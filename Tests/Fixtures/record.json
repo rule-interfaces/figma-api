@@ -1,0 +1,4790 @@
+{
+  "calls": {
+    "DELETE /v1/files/{file_key}/comments/{comment_id}": "v1.file(_:).comment(_:).delete",
+    "DELETE /v1/files/{file_key}/comments/{comment_id}/reactions": "v1.file(_:).comment(_:).reactions.delete",
+    "DELETE /v1/files/{file_key}/dev_resources/{dev_resource_id}": "v1.file(_:).devResource(_:).delete",
+    "DELETE /v2/webhooks/{webhook_id}": "v2.webhook(_:).delete",
+    "GET /v1/activity_logs": "v1.activityLogs.list",
+    "GET /v1/ai_usage/daily": "v1.aiUsage.daily.list",
+    "GET /v1/analytics/libraries/{file_key}/component/actions": "v1.analytics.library(_:).component.actions.list",
+    "GET /v1/analytics/libraries/{file_key}/component/usages": "v1.analytics.library(_:).component.usages.list",
+    "GET /v1/analytics/libraries/{file_key}/style/actions": "v1.analytics.library(_:).style.actions.list",
+    "GET /v1/analytics/libraries/{file_key}/style/usages": "v1.analytics.library(_:).style.usages.list",
+    "GET /v1/analytics/libraries/{file_key}/variable/actions": "v1.analytics.library(_:).variable.actions.list",
+    "GET /v1/analytics/libraries/{file_key}/variable/usages": "v1.analytics.library(_:).variable.usages.list",
+    "GET /v1/component_sets/{key}": "v1.componentSet(_:).get",
+    "GET /v1/components/{key}": "v1.component(_:).get",
+    "GET /v1/files/{file_key}": "v1.file(_:).get",
+    "GET /v1/files/{file_key}/comments": "v1.file(_:).comments.list",
+    "GET /v1/files/{file_key}/comments/{comment_id}/reactions": "v1.file(_:).comment(_:).reactions.list",
+    "GET /v1/files/{file_key}/component_sets": "v1.file(_:).componentSets.list",
+    "GET /v1/files/{file_key}/components": "v1.file(_:).components.list",
+    "GET /v1/files/{file_key}/dev_resources": "v1.file(_:).devResources.list",
+    "GET /v1/files/{file_key}/images": "v1.file(_:).images.get",
+    "GET /v1/files/{file_key}/meta": "v1.file(_:).meta.get",
+    "GET /v1/files/{file_key}/nodes": "v1.file(_:).nodes.get",
+    "GET /v1/files/{file_key}/styles": "v1.file(_:).styles.list",
+    "GET /v1/files/{file_key}/variables/local": "v1.file(_:).variables.local.get",
+    "GET /v1/files/{file_key}/variables/published": "v1.file(_:).variables.published.get",
+    "GET /v1/files/{file_key}/versions": "v1.file(_:).versions.list",
+    "GET /v1/images/{file_key}": "v1.images(_:).get",
+    "GET /v1/me": "v1.me.get",
+    "GET /v1/oembed": "v1.oembed.get",
+    "GET /v1/payments": "v1.payments.get",
+    "GET /v1/projects/{project_id}/files": "v1.project(_:).files.list",
+    "GET /v1/projects/{project_id}/meta": "v1.project(_:).meta.get",
+    "GET /v1/styles/{key}": "v1.style(_:).get",
+    "GET /v1/teams/{team_id}": "v1.team(_:).get",
+    "GET /v1/teams/{team_id}/component_sets": "v1.team(_:).componentSets.list",
+    "GET /v1/teams/{team_id}/components": "v1.team(_:).components.list",
+    "GET /v1/teams/{team_id}/projects": "v1.team(_:).projects.list",
+    "GET /v1/teams/{team_id}/styles": "v1.team(_:).styles.list",
+    "GET /v2/folders/{folder_id}/files": "v2.folder(_:).files.list",
+    "GET /v2/folders/{folder_id}/folders": "v2.folder(_:).folders.list",
+    "GET /v2/folders/{folder_id}/meta": "v2.folder(_:).meta.get",
+    "GET /v2/teams/{team_id}/folders": "v2.team(_:).folders.list",
+    "GET /v2/teams/{team_id}/webhooks": "v2.team(_:).webhooks.list",
+    "GET /v2/webhooks": "v2.webhooks.list",
+    "GET /v2/webhooks/{webhook_id}": "v2.webhook(_:).get",
+    "GET /v2/webhooks/{webhook_id}/requests": "v2.webhook(_:).requests.list",
+    "POST /v1/dev_resources": "v1.devResources.create",
+    "POST /v1/developer_logs": "v1.developerLogs.create",
+    "POST /v1/files/{file_key}/comments": "v1.file(_:).comments.create",
+    "POST /v1/files/{file_key}/comments/{comment_id}/reactions": "v1.file(_:).comment(_:).reactions.create",
+    "POST /v1/files/{file_key}/duplicate": "v1.file(_:).duplicate",
+    "POST /v1/files/{file_key}/variables": "v1.file(_:).variables.update",
+    "POST /v1/teams": "v1.teams.create",
+    "POST /v1/teams/{team_id}/folders": "v1.team(_:).createFolder",
+    "POST /v1/teams/{team_id}/invites": "v1.team(_:).invite",
+    "POST /v2/webhooks": "v2.webhooks.create",
+    "PUT /v1/dev_resources": "v1.devResources.update",
+    "PUT /v2/webhooks/{webhook_id}": "v2.webhook(_:).update"
+  },
+  "cases": {
+    "Figma.API.V1.ActivityLogs.Request.ListQuery.Order": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Figma.API.V1.Analytics.Libraries.Component.Actions.Reply.List.Rows": {
+      "LibraryAnalyticsComponentActionsByAsset[]": "libraryAnalyticsComponentActionsByAssetList",
+      "LibraryAnalyticsComponentActionsByTeam[]": "libraryAnalyticsComponentActionsByTeamList"
+    },
+    "Figma.API.V1.Analytics.Libraries.Component.Actions.Request.ListQuery.GroupBy": {
+      "component": "component",
+      "team": "team"
+    },
+    "Figma.API.V1.Analytics.Libraries.Component.Usages.Reply.List.Rows": {
+      "LibraryAnalyticsComponentUsagesByAsset[]": "libraryAnalyticsComponentUsagesByAssetList",
+      "LibraryAnalyticsComponentUsagesByFile[]": "libraryAnalyticsComponentUsagesByFileList"
+    },
+    "Figma.API.V1.Analytics.Libraries.Component.Usages.Request.ListQuery.GroupBy": {
+      "component": "component",
+      "file": "file"
+    },
+    "Figma.API.V1.Analytics.Libraries.Style.Actions.Reply.List.Rows": {
+      "LibraryAnalyticsStyleActionsByAsset[]": "libraryAnalyticsStyleActionsByAssetList",
+      "LibraryAnalyticsStyleActionsByTeam[]": "libraryAnalyticsStyleActionsByTeamList"
+    },
+    "Figma.API.V1.Analytics.Libraries.Style.Actions.Request.ListQuery.GroupBy": {
+      "style": "style",
+      "team": "team"
+    },
+    "Figma.API.V1.Analytics.Libraries.Style.Usages.Reply.List.Rows": {
+      "LibraryAnalyticsStyleUsagesByAsset[]": "libraryAnalyticsStyleUsagesByAssetList",
+      "LibraryAnalyticsStyleUsagesByFile[]": "libraryAnalyticsStyleUsagesByFileList"
+    },
+    "Figma.API.V1.Analytics.Libraries.Style.Usages.Request.ListQuery.GroupBy": {
+      "file": "file",
+      "style": "style"
+    },
+    "Figma.API.V1.Analytics.Libraries.Variable.Actions.Reply.List.Rows": {
+      "LibraryAnalyticsVariableActionsByAsset[]": "libraryAnalyticsVariableActionsByAssetList",
+      "LibraryAnalyticsVariableActionsByTeam[]": "libraryAnalyticsVariableActionsByTeamList"
+    },
+    "Figma.API.V1.Analytics.Libraries.Variable.Actions.Request.ListQuery.GroupBy": {
+      "team": "team",
+      "variable": "variable"
+    },
+    "Figma.API.V1.Analytics.Libraries.Variable.Usages.Reply.List.Rows": {
+      "LibraryAnalyticsVariableUsagesByAsset[]": "libraryAnalyticsVariableUsagesByAssetList",
+      "LibraryAnalyticsVariableUsagesByFile[]": "libraryAnalyticsVariableUsagesByFileList"
+    },
+    "Figma.API.V1.Analytics.Libraries.Variable.Usages.Request.ListQuery.GroupBy": {
+      "file": "file",
+      "variable": "variable"
+    },
+    "Figma.API.V1.ComponentSets.Reply.Get.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Components.Reply.Get.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.DeveloperLogs.Reply.Create.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.DeveloperLogs.Request.Create.DateRange": {
+      "last_24h": "last24H",
+      "last_30d": "last30D",
+      "last_7d": "last7D"
+    },
+    "Figma.API.V1.DeveloperLogs.Request.Create.EventSource": {
+      "mcp_server": "mcpServer",
+      "rest_api": "restApi"
+    },
+    "Figma.API.V1.DeveloperLogs.Request.Create.TokenType": {
+      "developer_token": "developerToken",
+      "oauth_token": "oauthToken",
+      "plan_access_token": "planAccessToken"
+    },
+    "Figma.API.V1.Files.Comments.Reactions.Reply.Create.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Files.Comments.Reactions.Reply.Delete.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Files.Comments.Reply.Delete.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Files.Comments.Request.Create.ClientMeta": {
+      "FrameOffset": "frameOffset",
+      "FrameOffsetRegion": "frameOffsetRegion",
+      "Region": "region",
+      "Vector": "vector"
+    },
+    "Figma.API.V1.Files.ComponentSets.Reply.List.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Files.Components.Reply.List.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Files.Images.Reply.Get.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Files.Meta.Reply.Get.File.EditorType": {
+      "buzz": "buzz",
+      "figjam": "figjam",
+      "figma": "figma",
+      "make": "make",
+      "sites": "sites",
+      "slides": "slides"
+    },
+    "Figma.API.V1.Files.Meta.Reply.Get.File.LinkAccess": {
+      "edit": "edit",
+      "inherit": "inherit",
+      "org_edit": "orgEdit",
+      "org_view": "orgView",
+      "view": "view"
+    },
+    "Figma.API.V1.Files.Meta.Reply.Get.File.Role": {
+      "editor": "editor",
+      "owner": "owner",
+      "viewer": "viewer"
+    },
+    "Figma.API.V1.Files.Nodes.Reply.Get.EditorType": {
+      "figjam": "figjam",
+      "figma": "figma"
+    },
+    "Figma.API.V1.Files.Nodes.Reply.Get.Role": {
+      "editor": "editor",
+      "owner": "owner",
+      "viewer": "viewer"
+    },
+    "Figma.API.V1.Files.Reply.Duplicate.EditorType": {
+      "buzz": "buzz",
+      "figjam": "figjam",
+      "figma": "figma",
+      "make": "make",
+      "slides": "slides"
+    },
+    "Figma.API.V1.Files.Reply.Get.EditorType": {
+      "figjam": "figjam",
+      "figma": "figma"
+    },
+    "Figma.API.V1.Files.Reply.Get.Role": {
+      "editor": "editor",
+      "owner": "owner",
+      "viewer": "viewer"
+    },
+    "Figma.API.V1.Files.Styles.Reply.List.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Files.Variables.Local.Reply.Get.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Files.Variables.Published.Reply.Get.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Files.Variables.Reply.Update.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Images.Request.GetQuery.Format": {
+      "jpg": "jpg",
+      "pdf": "pdf",
+      "png": "png",
+      "svg": "svg"
+    },
+    "Figma.API.V1.Payments.Reply.Get.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Styles.Reply.Get.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Teams.ComponentSets.Reply.List.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Teams.Components.Reply.List.Error": {
+      "false": "false"
+    },
+    "Figma.API.V1.Teams.Reply.CreateFolder.SharingAudienceControl": {
+      "invite_only": "inviteOnly",
+      "plan_edit": "planEdit",
+      "plan_view": "planView",
+      "workspace_edit": "workspaceEdit",
+      "workspace_view": "workspaceView"
+    },
+    "Figma.API.V1.Teams.Reply.Invite.Invites.Role": {
+      "admin": "admin",
+      "editor": "editor",
+      "viewer": "viewer"
+    },
+    "Figma.API.V1.Teams.Request.Create.OrgDiscoverability": {
+      "discoverable": "discoverable",
+      "hidden": "hidden"
+    },
+    "Figma.API.V1.Teams.Request.Create.SharingAudienceControl": {
+      "invite_only": "inviteOnly",
+      "org_edit": "orgEdit",
+      "org_view": "orgView",
+      "workspace_edit": "workspaceEdit",
+      "workspace_view": "workspaceView"
+    },
+    "Figma.API.V1.Teams.Request.CreateFolder.SharingAudienceControl": {
+      "invite_only": "inviteOnly",
+      "plan_edit": "planEdit",
+      "plan_view": "planView",
+      "workspace_edit": "workspaceEdit",
+      "workspace_view": "workspaceView"
+    },
+    "Figma.API.V1.Teams.Request.Invite.Role": {
+      "admin": "admin",
+      "editor": "editor",
+      "viewer": "viewer"
+    },
+    "Figma.API.V1.Teams.Styles.Reply.List.Error": {
+      "false": "false"
+    },
+    "Figma.API.V2.Webhooks.Request.Create.EventType": {
+      "DEV_MODE_STATUS_UPDATE": "devModeStatusUpdate",
+      "FILE_COMMENT": "fileComment",
+      "FILE_DELETE": "fileDelete",
+      "FILE_UPDATE": "fileUpdate",
+      "FILE_VERSION_UPDATE": "fileVersionUpdate",
+      "LIBRARY_PUBLISH": "libraryPublish",
+      "PING": "ping"
+    },
+    "Figma.API.V2.Webhooks.Request.Create.Status": {
+      "ACTIVE": "active",
+      "PAUSED": "paused"
+    },
+    "Figma.API.V2.Webhooks.Request.Update.EventType": {
+      "DEV_MODE_STATUS_UPDATE": "devModeStatusUpdate",
+      "FILE_COMMENT": "fileComment",
+      "FILE_DELETE": "fileDelete",
+      "FILE_UPDATE": "fileUpdate",
+      "FILE_VERSION_UPDATE": "fileVersionUpdate",
+      "LIBRARY_PUBLISH": "libraryPublish",
+      "PING": "ping"
+    },
+    "Figma.API.V2.Webhooks.Request.Update.Status": {
+      "ACTIVE": "active",
+      "PAUSED": "paused"
+    },
+    "Figma.Action": {
+      "ConditionalAction": "conditionalAction",
+      "NodeAction": "nodeAction",
+      "OpenURLAction": "openUrlAction",
+      "SetVariableAction": "setVariableAction",
+      "SetVariableModeAction": "setVariableModeAction",
+      "UpdateMediaRuntimeAction": "updateMediaRuntimeAction",
+      "object": "object"
+    },
+    "Figma.Action.Object.TypeValue": {
+      "BACK": "back",
+      "CLOSE": "close"
+    },
+    "Figma.ActivityLog.Entity": {
+      "ActivityLogFileEntity": "activityLogFileEntity",
+      "ActivityLogFileRepoEntity": "activityLogFileRepoEntity",
+      "ActivityLogOrgEntity": "activityLogOrgEntity",
+      "ActivityLogPluginEntity": "activityLogPluginEntity",
+      "ActivityLogProjectEntity": "activityLogProjectEntity",
+      "ActivityLogTeamEntity": "activityLogTeamEntity",
+      "ActivityLogUserEntity": "activityLogUserEntity",
+      "ActivityLogWidgetEntity": "activityLogWidgetEntity",
+      "ActivityLogWorkspaceEntity": "activityLogWorkspaceEntity"
+    },
+    "Figma.ActivityLogFileEntity.EditorType": {
+      "figjam": "figjam",
+      "figma": "figma"
+    },
+    "Figma.ActivityLogFileEntity.LinkAccess": {
+      "edit": "edit",
+      "inherit": "inherit",
+      "org_edit": "orgEdit",
+      "org_view": "orgView",
+      "view": "view"
+    },
+    "Figma.ActivityLogFileEntity.ProtoLinkAccess": {
+      "inherit": "inherit",
+      "org_view": "orgView",
+      "view": "view"
+    },
+    "Figma.ActivityLogFileEntity.TypeValue": {
+      "file": "file"
+    },
+    "Figma.ActivityLogFileRepoEntity.TypeValue": {
+      "file_repo": "fileRepo"
+    },
+    "Figma.ActivityLogOrgEntity.TypeValue": {
+      "org": "org"
+    },
+    "Figma.ActivityLogPluginEntity.EditorType": {
+      "figjam": "figjam",
+      "figma": "figma"
+    },
+    "Figma.ActivityLogPluginEntity.TypeValue": {
+      "plugin": "plugin"
+    },
+    "Figma.ActivityLogProjectEntity.TypeValue": {
+      "project": "project"
+    },
+    "Figma.ActivityLogTeamEntity.TypeValue": {
+      "team": "team"
+    },
+    "Figma.ActivityLogUserEntity.TypeValue": {
+      "user": "user"
+    },
+    "Figma.ActivityLogWidgetEntity.EditorType": {
+      "figjam": "figjam",
+      "figma": "figma"
+    },
+    "Figma.ActivityLogWidgetEntity.TypeValue": {
+      "widget": "widget"
+    },
+    "Figma.ActivityLogWorkspaceEntity.TypeValue": {
+      "workspace": "workspace"
+    },
+    "Figma.AfterTimeoutTrigger.TypeValue": {
+      "AFTER_TIMEOUT": "afterTimeout"
+    },
+    "Figma.AiUsageDailyRow.EditorType": {
+      "buzz": "buzz",
+      "design": "design",
+      "figjam": "figjam",
+      "make": "make",
+      "not_applicable": "notApplicable",
+      "sites": "sites",
+      "slides": "slides"
+    },
+    "Figma.BlurEffect": {
+      "NormalBlurEffect": "normalBlurEffect",
+      "ProgressiveBlurEffect": "progressiveBlurEffect"
+    },
+    "Figma.BooleanOperationNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.BooleanOperationNode.BooleanOperation": {
+      "EXCLUDE": "exclude",
+      "INTERSECT": "intersect",
+      "SUBTRACT": "subtract",
+      "UNION": "union"
+    },
+    "Figma.BooleanOperationNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.BooleanOperationNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.BooleanOperationNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.BooleanOperationNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.BooleanOperationNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.BooleanOperationNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.BooleanOperationNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.BooleanOperationNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.BooleanOperationNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.BooleanOperationNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.BooleanOperationNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.BooleanOperationNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.CanvasNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.Comment.ClientMeta": {
+      "FrameOffset": "frameOffset",
+      "FrameOffsetRegion": "frameOffsetRegion",
+      "Region": "region",
+      "Vector": "vector"
+    },
+    "Figma.ComponentNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.ComponentNode.CounterAxisAlignContent": {
+      "AUTO": "auto",
+      "SPACE_BETWEEN": "spaceBetween"
+    },
+    "Figma.ComponentNode.CounterAxisAlignItems": {
+      "BASELINE": "baseline",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.ComponentNode.CounterAxisSizingMode": {
+      "AUTO": "auto",
+      "FIXED": "fixed"
+    },
+    "Figma.ComponentNode.DevStatus.TypeValue": {
+      "COMPLETED": "completed",
+      "NONE": "none",
+      "READY_FOR_DEV": "readyForDev"
+    },
+    "Figma.ComponentNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.ComponentNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.ComponentNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.ComponentNode.LayoutMode": {
+      "GRID": "grid",
+      "HORIZONTAL": "horizontal",
+      "NONE": "none",
+      "VERTICAL": "vertical"
+    },
+    "Figma.ComponentNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.ComponentNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.ComponentNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.ComponentNode.LayoutWrap": {
+      "NO_WRAP": "noWrap",
+      "WRAP": "wrap"
+    },
+    "Figma.ComponentNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.ComponentNode.OverflowDirection": {
+      "HORIZONTAL_AND_VERTICAL_SCROLLING": "horizontalAndVerticalScrolling",
+      "HORIZONTAL_SCROLLING": "horizontalScrolling",
+      "NONE": "none",
+      "VERTICAL_SCROLLING": "verticalScrolling"
+    },
+    "Figma.ComponentNode.PrimaryAxisAlignItems": {
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min",
+      "SPACE_BETWEEN": "spaceBetween"
+    },
+    "Figma.ComponentNode.PrimaryAxisSizingMode": {
+      "AUTO": "auto",
+      "FIXED": "fixed"
+    },
+    "Figma.ComponentNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.ComponentNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.ComponentNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.ComponentNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.ComponentNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.ComponentProperty.TypeValue": {
+      "BOOLEAN": "boolean",
+      "INSTANCE_SWAP": "instanceSwap",
+      "SLOT": "slot",
+      "TEXT": "text",
+      "VARIANT": "variant"
+    },
+    "Figma.ComponentProperty.Value": {
+      "SlotContentId": "slotContentId",
+      "boolean": "flag",
+      "string": "text"
+    },
+    "Figma.ComponentPropertyDefinition.DefaultValue": {
+      "SlotContentId": "slotContentId",
+      "boolean": "flag",
+      "string": "text"
+    },
+    "Figma.ComponentPropertyDefinition.TypeValue": {
+      "BOOLEAN": "boolean",
+      "INSTANCE_SWAP": "instanceSwap",
+      "SLOT": "slot",
+      "TEXT": "text",
+      "VARIANT": "variant"
+    },
+    "Figma.ComponentSetNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.ComponentSetNode.CounterAxisAlignContent": {
+      "AUTO": "auto",
+      "SPACE_BETWEEN": "spaceBetween"
+    },
+    "Figma.ComponentSetNode.CounterAxisAlignItems": {
+      "BASELINE": "baseline",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.ComponentSetNode.CounterAxisSizingMode": {
+      "AUTO": "auto",
+      "FIXED": "fixed"
+    },
+    "Figma.ComponentSetNode.DevStatus.TypeValue": {
+      "COMPLETED": "completed",
+      "NONE": "none",
+      "READY_FOR_DEV": "readyForDev"
+    },
+    "Figma.ComponentSetNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.ComponentSetNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.ComponentSetNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.ComponentSetNode.LayoutMode": {
+      "GRID": "grid",
+      "HORIZONTAL": "horizontal",
+      "NONE": "none",
+      "VERTICAL": "vertical"
+    },
+    "Figma.ComponentSetNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.ComponentSetNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.ComponentSetNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.ComponentSetNode.LayoutWrap": {
+      "NO_WRAP": "noWrap",
+      "WRAP": "wrap"
+    },
+    "Figma.ComponentSetNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.ComponentSetNode.OverflowDirection": {
+      "HORIZONTAL_AND_VERTICAL_SCROLLING": "horizontalAndVerticalScrolling",
+      "HORIZONTAL_SCROLLING": "horizontalScrolling",
+      "NONE": "none",
+      "VERTICAL_SCROLLING": "verticalScrolling"
+    },
+    "Figma.ComponentSetNode.PrimaryAxisAlignItems": {
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min",
+      "SPACE_BETWEEN": "spaceBetween"
+    },
+    "Figma.ComponentSetNode.PrimaryAxisSizingMode": {
+      "AUTO": "auto",
+      "FIXED": "fixed"
+    },
+    "Figma.ComponentSetNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.ComponentSetNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.ComponentSetNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.ComponentSetNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.ComponentSetNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.ConditionalAction.TypeValue": {
+      "CONDITIONAL": "conditional"
+    },
+    "Figma.ConnectorEndpoint": {
+      "object": "position",
+      "object 2": "magnet"
+    },
+    "Figma.ConnectorEndpoint.Magnet.MagnetValue": {
+      "AUTO": "auto",
+      "BOTTOM": "bottom",
+      "CENTER": "center",
+      "LEFT": "left",
+      "RIGHT": "right",
+      "TOP": "top"
+    },
+    "Figma.ConnectorNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.ConnectorNode.ConnectorEndStrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled"
+    },
+    "Figma.ConnectorNode.ConnectorLineType": {
+      "CURVED": "curved",
+      "ELBOWED": "elbowed",
+      "STRAIGHT": "straight"
+    },
+    "Figma.ConnectorNode.ConnectorStartStrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled"
+    },
+    "Figma.ConnectorNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.ConnectorNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.ConnectorNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.ConnectorNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.ConnectorNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.ConnectorNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.ConnectorNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.ConnectorNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.ConnectorNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.Constraint.TypeValue": {
+      "HEIGHT": "height",
+      "SCALE": "scale",
+      "WIDTH": "width"
+    },
+    "Figma.DeveloperLogAction.EventSource": {
+      "mcp_server": "mcpServer",
+      "rest_api": "restApi"
+    },
+    "Figma.DeveloperLogActor.TokenType": {
+      "developer_token": "developerToken",
+      "oauth_token": "oauthToken",
+      "plan_access_token": "planAccessToken"
+    },
+    "Figma.DeveloperLogResource.TypeValue": {
+      "file": "file",
+      "project": "project",
+      "team": "team"
+    },
+    "Figma.DirectionalTransition.Direction": {
+      "BOTTOM": "bottom",
+      "LEFT": "left",
+      "RIGHT": "right",
+      "TOP": "top"
+    },
+    "Figma.DirectionalTransition.TypeValue": {
+      "MOVE_IN": "moveIn",
+      "MOVE_OUT": "moveOut",
+      "PUSH": "push",
+      "SLIDE_IN": "slideIn",
+      "SLIDE_OUT": "slideOut"
+    },
+    "Figma.DocumentNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.DropShadowEffect.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.DropShadowEffect.TypeValue": {
+      "DROP_SHADOW": "dropShadow"
+    },
+    "Figma.DuotoneNoiseEffect.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.DuotoneNoiseEffect.NoiseType": {
+      "DUOTONE": "duotone"
+    },
+    "Figma.DuotoneNoiseEffect.TypeValue": {
+      "NOISE": "noise"
+    },
+    "Figma.Easing.TypeValue": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.Effect": {
+      "BlurEffect": "blurEffect",
+      "DropShadowEffect": "dropShadowEffect",
+      "InnerShadowEffect": "innerShadowEffect",
+      "NoiseEffect": "noiseEffect",
+      "TextureEffect": "textureEffect"
+    },
+    "Figma.EllipseNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.EllipseNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.EllipseNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.EllipseNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.EllipseNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.EllipseNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.EllipseNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.EllipseNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.EllipseNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.EllipseNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.EllipseNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.EllipseNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.EllipseNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.EmbedNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.ExportSetting.Format": {
+      "JPG": "jpg",
+      "PDF": "pdf",
+      "PNG": "png",
+      "SVG": "svg"
+    },
+    "Figma.Expression.ExpressionFunction": {
+      "ADDITION": "addition",
+      "AND": "and",
+      "DIVISION": "division",
+      "EQUALS": "equals",
+      "GREATER_THAN": "greaterThan",
+      "GREATER_THAN_OR_EQUAL": "greaterThanOrEqual",
+      "LESS_THAN": "lessThan",
+      "LESS_THAN_OR_EQUAL": "lessThanOrEqual",
+      "MULTIPLICATION": "multiplication",
+      "NEGATE": "negate",
+      "NOT": "not",
+      "NOT_EQUAL": "notEqual",
+      "OR": "or",
+      "SUBTRACTION": "subtraction",
+      "VAR_MODE_LOOKUP": "varModeLookup"
+    },
+    "Figma.Folder.SharingAudienceControl": {
+      "invite_only": "inviteOnly",
+      "plan_edit": "planEdit",
+      "plan_view": "planView",
+      "workspace_edit": "workspaceEdit",
+      "workspace_view": "workspaceView"
+    },
+    "Figma.FrameNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.FrameNode.CounterAxisAlignContent": {
+      "AUTO": "auto",
+      "SPACE_BETWEEN": "spaceBetween"
+    },
+    "Figma.FrameNode.CounterAxisAlignItems": {
+      "BASELINE": "baseline",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.FrameNode.CounterAxisSizingMode": {
+      "AUTO": "auto",
+      "FIXED": "fixed"
+    },
+    "Figma.FrameNode.DevStatus.TypeValue": {
+      "COMPLETED": "completed",
+      "NONE": "none",
+      "READY_FOR_DEV": "readyForDev"
+    },
+    "Figma.FrameNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.FrameNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.FrameNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.FrameNode.LayoutMode": {
+      "GRID": "grid",
+      "HORIZONTAL": "horizontal",
+      "NONE": "none",
+      "VERTICAL": "vertical"
+    },
+    "Figma.FrameNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.FrameNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.FrameNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.FrameNode.LayoutWrap": {
+      "NO_WRAP": "noWrap",
+      "WRAP": "wrap"
+    },
+    "Figma.FrameNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.FrameNode.OverflowDirection": {
+      "HORIZONTAL_AND_VERTICAL_SCROLLING": "horizontalAndVerticalScrolling",
+      "HORIZONTAL_SCROLLING": "horizontalScrolling",
+      "NONE": "none",
+      "VERTICAL_SCROLLING": "verticalScrolling"
+    },
+    "Figma.FrameNode.PrimaryAxisAlignItems": {
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min",
+      "SPACE_BETWEEN": "spaceBetween"
+    },
+    "Figma.FrameNode.PrimaryAxisSizingMode": {
+      "AUTO": "auto",
+      "FIXED": "fixed"
+    },
+    "Figma.FrameNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.FrameNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.FrameNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.FrameNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.FrameNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.FrameOffsetRegion.CommentPinCorner": {
+      "bottom-left": "bottomLeft",
+      "bottom-right": "bottomRight",
+      "top-left": "topLeft",
+      "top-right": "topRight"
+    },
+    "Figma.GradientPaint.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.GradientPaint.TypeValue": {
+      "GRADIENT_ANGULAR": "gradientAngular",
+      "GRADIENT_DIAMOND": "gradientDiamond",
+      "GRADIENT_LINEAR": "gradientLinear",
+      "GRADIENT_RADIAL": "gradientRadial"
+    },
+    "Figma.GroupNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.GroupNode.CounterAxisAlignContent": {
+      "AUTO": "auto",
+      "SPACE_BETWEEN": "spaceBetween"
+    },
+    "Figma.GroupNode.CounterAxisAlignItems": {
+      "BASELINE": "baseline",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.GroupNode.CounterAxisSizingMode": {
+      "AUTO": "auto",
+      "FIXED": "fixed"
+    },
+    "Figma.GroupNode.DevStatus.TypeValue": {
+      "COMPLETED": "completed",
+      "NONE": "none",
+      "READY_FOR_DEV": "readyForDev"
+    },
+    "Figma.GroupNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.GroupNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.GroupNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.GroupNode.LayoutMode": {
+      "GRID": "grid",
+      "HORIZONTAL": "horizontal",
+      "NONE": "none",
+      "VERTICAL": "vertical"
+    },
+    "Figma.GroupNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.GroupNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.GroupNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.GroupNode.LayoutWrap": {
+      "NO_WRAP": "noWrap",
+      "WRAP": "wrap"
+    },
+    "Figma.GroupNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.GroupNode.OverflowDirection": {
+      "HORIZONTAL_AND_VERTICAL_SCROLLING": "horizontalAndVerticalScrolling",
+      "HORIZONTAL_SCROLLING": "horizontalScrolling",
+      "NONE": "none",
+      "VERTICAL_SCROLLING": "verticalScrolling"
+    },
+    "Figma.GroupNode.PrimaryAxisAlignItems": {
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min",
+      "SPACE_BETWEEN": "spaceBetween"
+    },
+    "Figma.GroupNode.PrimaryAxisSizingMode": {
+      "AUTO": "auto",
+      "FIXED": "fixed"
+    },
+    "Figma.GroupNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.GroupNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.GroupNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.GroupNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.GroupNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.Hyperlink.TypeValue": {
+      "NODE": "node",
+      "URL": "url"
+    },
+    "Figma.ImagePaint.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.ImagePaint.ScaleMode": {
+      "FILL": "fill",
+      "FIT": "fit",
+      "STRETCH": "stretch",
+      "TILE": "tile"
+    },
+    "Figma.ImagePaint.TypeValue": {
+      "IMAGE": "image"
+    },
+    "Figma.InnerShadowEffect.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.InstanceNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.InstanceNode.CounterAxisAlignContent": {
+      "AUTO": "auto",
+      "SPACE_BETWEEN": "spaceBetween"
+    },
+    "Figma.InstanceNode.CounterAxisAlignItems": {
+      "BASELINE": "baseline",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.InstanceNode.CounterAxisSizingMode": {
+      "AUTO": "auto",
+      "FIXED": "fixed"
+    },
+    "Figma.InstanceNode.DevStatus.TypeValue": {
+      "COMPLETED": "completed",
+      "NONE": "none",
+      "READY_FOR_DEV": "readyForDev"
+    },
+    "Figma.InstanceNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.InstanceNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.InstanceNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.InstanceNode.LayoutMode": {
+      "GRID": "grid",
+      "HORIZONTAL": "horizontal",
+      "NONE": "none",
+      "VERTICAL": "vertical"
+    },
+    "Figma.InstanceNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.InstanceNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.InstanceNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.InstanceNode.LayoutWrap": {
+      "NO_WRAP": "noWrap",
+      "WRAP": "wrap"
+    },
+    "Figma.InstanceNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.InstanceNode.OverflowDirection": {
+      "HORIZONTAL_AND_VERTICAL_SCROLLING": "horizontalAndVerticalScrolling",
+      "HORIZONTAL_SCROLLING": "horizontalScrolling",
+      "NONE": "none",
+      "VERTICAL_SCROLLING": "verticalScrolling"
+    },
+    "Figma.InstanceNode.PrimaryAxisAlignItems": {
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min",
+      "SPACE_BETWEEN": "spaceBetween"
+    },
+    "Figma.InstanceNode.PrimaryAxisSizingMode": {
+      "AUTO": "auto",
+      "FIXED": "fixed"
+    },
+    "Figma.InstanceNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.InstanceNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.InstanceNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.InstanceNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.InstanceNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.InstanceSwapPreferredValue.TypeValue": {
+      "COMPONENT": "component",
+      "COMPONENT_SET": "componentSet"
+    },
+    "Figma.LayoutConstraint.Horizontal": {
+      "CENTER": "center",
+      "LEFT": "left",
+      "LEFT_RIGHT": "leftRight",
+      "RIGHT": "right",
+      "SCALE": "scale"
+    },
+    "Figma.LayoutConstraint.Vertical": {
+      "BOTTOM": "bottom",
+      "CENTER": "center",
+      "SCALE": "scale",
+      "TOP": "top",
+      "TOP_BOTTOM": "topBottom"
+    },
+    "Figma.LayoutGrid.Alignment": {
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.LayoutGrid.Pattern": {
+      "COLUMNS": "columns",
+      "GRID": "grid",
+      "ROWS": "rows"
+    },
+    "Figma.LineNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.LineNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.LineNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.LineNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.LineNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.LineNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.LineNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.LineNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.LineNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.LineNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.LineNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.LineNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.LineNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.LinkUnfurlNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.LocalVariable.ResolvedType": {
+      "BOOLEAN": "boolean",
+      "COLOR": "color",
+      "FLOAT": "float",
+      "STRING": "string"
+    },
+    "Figma.LocalVariable.Scopes": {
+      "ALL_FILLS": "allFills",
+      "ALL_SCOPES": "allScopes",
+      "COLOR_OPACITY": "colorOpacity",
+      "CORNER_RADIUS": "cornerRadius",
+      "EFFECT_COLOR": "effectColor",
+      "EFFECT_FLOAT": "effectFloat",
+      "FONT_FAMILY": "fontFamily",
+      "FONT_SIZE": "fontSize",
+      "FONT_STYLE": "fontStyle",
+      "FONT_VARIATIONS": "fontVariations",
+      "FONT_WEIGHT": "fontWeight",
+      "FRAME_FILL": "frameFill",
+      "GAP": "gap",
+      "LETTER_SPACING": "letterSpacing",
+      "LINE_HEIGHT": "lineHeight",
+      "OPACITY": "opacity",
+      "PARAGRAPH_INDENT": "paragraphIndent",
+      "PARAGRAPH_SPACING": "paragraphSpacing",
+      "SHAPE_FILL": "shapeFill",
+      "STROKE_COLOR": "strokeColor",
+      "STROKE_FLOAT": "strokeFloat",
+      "TEXT_CONTENT": "textContent",
+      "TEXT_FILL": "textFill",
+      "WIDTH_HEIGHT": "widthHeight"
+    },
+    "Figma.LocalVariable.ValuesByMode": {
+      "RGBA": "rgba",
+      "VariableAlias": "variableAlias",
+      "VariableComposedColor": "any",
+      "boolean": "flag",
+      "number": "number",
+      "string": "text"
+    },
+    "Figma.Measurement.Offset": {
+      "MeasurementOffsetInner": "measurementOffsetInner",
+      "MeasurementOffsetOuter": "measurementOffsetOuter"
+    },
+    "Figma.MeasurementOffsetInner.TypeValue": {
+      "INNER": "inner"
+    },
+    "Figma.MeasurementOffsetOuter.TypeValue": {
+      "OUTER": "outer"
+    },
+    "Figma.MeasurementStartEnd.Side": {
+      "BOTTOM": "bottom",
+      "LEFT": "left",
+      "RIGHT": "right",
+      "TOP": "top"
+    },
+    "Figma.MonotoneNoiseEffect.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.MonotoneNoiseEffect.NoiseType": {
+      "MONOTONE": "monotone"
+    },
+    "Figma.MonotoneNoiseEffect.TypeValue": {
+      "NOISE": "noise"
+    },
+    "Figma.MultitoneNoiseEffect.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.MultitoneNoiseEffect.NoiseType": {
+      "MULTITONE": "multitone"
+    },
+    "Figma.MultitoneNoiseEffect.TypeValue": {
+      "NOISE": "noise"
+    },
+    "Figma.Node": {
+      "BooleanOperationNode": "booleanOperationNode",
+      "CanvasNode": "canvasNode",
+      "ComponentNode": "componentNode",
+      "ComponentSetNode": "componentSetNode",
+      "ConnectorNode": "connectorNode",
+      "DocumentNode": "documentNode",
+      "EllipseNode": "ellipseNode",
+      "EmbedNode": "embedNode",
+      "FrameNode": "frameNode",
+      "GroupNode": "groupNode",
+      "InstanceNode": "instanceNode",
+      "LineNode": "lineNode",
+      "LinkUnfurlNode": "linkUnfurlNode",
+      "RectangleNode": "rectangleNode",
+      "RegularPolygonNode": "regularPolygonNode",
+      "SectionNode": "sectionNode",
+      "ShapeWithTextNode": "shapeWithTextNode",
+      "SliceNode": "sliceNode",
+      "StarNode": "starNode",
+      "StickyNode": "stickyNode",
+      "TableCellNode": "tableCellNode",
+      "TableNode": "tableNode",
+      "TextNode": "textNode",
+      "TextPathNode": "textPathNode",
+      "TransformGroupNode": "transformGroupNode",
+      "VectorNode": "vectorNode",
+      "WashiTapeNode": "washiTapeNode",
+      "WidgetNode": "widgetNode"
+    },
+    "Figma.NodeAction.Navigation": {
+      "CHANGE_TO": "changeTo",
+      "NAVIGATE": "navigate",
+      "OVERLAY": "overlay",
+      "SCROLL_TO": "scrollTo",
+      "SWAP": "swap"
+    },
+    "Figma.NodeAction.TypeValue": {
+      "NODE": "node"
+    },
+    "Figma.NoiseEffect": {
+      "DuotoneNoiseEffect": "duotoneNoiseEffect",
+      "MonotoneNoiseEffect": "monotoneNoiseEffect",
+      "MultitoneNoiseEffect": "multitoneNoiseEffect"
+    },
+    "Figma.NormalBlurEffect.TypeValue": {
+      "BACKGROUND_BLUR": "backgroundBlur",
+      "LAYER_BLUR": "layerBlur"
+    },
+    "Figma.OnKeyDownTrigger.Device": {
+      "KEYBOARD": "keyboard",
+      "PS4": "ps4",
+      "SWITCH_PRO": "switchPro",
+      "UNKNOWN_CONTROLLER": "unknownController",
+      "XBOX_ONE": "xboxOne"
+    },
+    "Figma.OnKeyDownTrigger.TypeValue": {
+      "ON_KEY_DOWN": "onKeyDown"
+    },
+    "Figma.OnMediaHitTrigger.TypeValue": {
+      "ON_MEDIA_HIT": "onMediaHit"
+    },
+    "Figma.OpenURLAction.TypeValue": {
+      "URL": "url"
+    },
+    "Figma.Paint": {
+      "GradientPaint": "gradientPaint",
+      "ImagePaint": "imagePaint",
+      "PatternPaint": "patternPaint",
+      "SolidPaint": "solidPaint"
+    },
+    "Figma.PathValue.WindingRule": {
+      "EVENODD": "evenodd",
+      "NONZERO": "nonzero"
+    },
+    "Figma.PatternPaint.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.PatternPaint.HorizontalAlignment": {
+      "CENTER": "center",
+      "END": "end",
+      "START": "start"
+    },
+    "Figma.PatternPaint.TileType": {
+      "HORIZONTAL_HEXAGONAL": "horizontalHexagonal",
+      "RECTANGULAR": "rectangular",
+      "VERTICAL_HEXAGONAL": "verticalHexagonal"
+    },
+    "Figma.PatternPaint.TypeValue": {
+      "PATTERN": "pattern"
+    },
+    "Figma.PatternPaint.VerticalAlignment": {
+      "CENTER": "center",
+      "END": "end",
+      "START": "start"
+    },
+    "Figma.PaymentInformation.ResourceType": {
+      "COMMUNITY_FILE": "communityFile",
+      "PLUGIN": "plugin",
+      "WIDGET": "widget"
+    },
+    "Figma.PaymentStatus.TypeValue": {
+      "PAID": "paid",
+      "TRIAL": "trial",
+      "UNPAID": "unpaid"
+    },
+    "Figma.ProgressiveBlurEffect.BlurType": {
+      "PROGRESSIVE": "progressive"
+    },
+    "Figma.ProgressiveBlurEffect.TypeValue": {
+      "BACKGROUND_BLUR": "backgroundBlur",
+      "LAYER_BLUR": "layerBlur"
+    },
+    "Figma.PrototypeDevice.Rotation": {
+      "CCW_90": "ccw90",
+      "NONE": "none"
+    },
+    "Figma.PrototypeDevice.TypeValue": {
+      "CUSTOM": "custom",
+      "NONE": "none",
+      "PRESENTATION": "presentation",
+      "PRESET": "preset"
+    },
+    "Figma.PublishedStyle.StyleType": {
+      "EFFECT": "effect",
+      "FILL": "fill",
+      "GRID": "grid",
+      "TEXT": "text"
+    },
+    "Figma.PublishedVariable.ResolvedDataType": {
+      "BOOLEAN": "boolean",
+      "COLOR": "color",
+      "FLOAT": "float",
+      "STRING": "string"
+    },
+    "Figma.RectangleNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.RectangleNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.RectangleNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.RectangleNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.RectangleNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.RectangleNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.RectangleNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.RectangleNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.RectangleNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.RectangleNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.RectangleNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.RectangleNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.RectangleNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.Region.CommentPinCorner": {
+      "bottom-left": "bottomLeft",
+      "bottom-right": "bottomRight",
+      "top-left": "topLeft",
+      "top-right": "topRight"
+    },
+    "Figma.RegularPolygonNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.RegularPolygonNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.RegularPolygonNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.RegularPolygonNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.RegularPolygonNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.RegularPolygonNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.RegularPolygonNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.RegularPolygonNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.RegularPolygonNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.RegularPolygonNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.RegularPolygonNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.RegularPolygonNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.RegularPolygonNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.SectionNode.DevStatus.TypeValue": {
+      "COMPLETED": "completed",
+      "NONE": "none",
+      "READY_FOR_DEV": "readyForDev"
+    },
+    "Figma.SectionNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.SectionNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.SectionNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.SectionNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.SectionNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.SectionNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.SectionNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.SectionNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.SectionNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.SectionNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.SetVariableAction.TypeValue": {
+      "SET_VARIABLE": "setVariable"
+    },
+    "Figma.SetVariableModeAction.TypeValue": {
+      "SET_VARIABLE_MODE": "setVariableMode"
+    },
+    "Figma.ShapeWithTextNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.ShapeWithTextNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.ShapeWithTextNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.ShapeWithTextNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.ShapeWithTextNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.ShapeWithTextNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.ShapeWithTextNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.ShapeWithTextNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.ShapeWithTextNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.ShapeWithTextNode.ShapeType": {
+      "ARROW_LEFT": "arrowLeft",
+      "ARROW_RIGHT": "arrowRight",
+      "CHEVRON": "chevron",
+      "DIAMOND": "diamond",
+      "DOCUMENT_MULTIPLE": "documentMultiple",
+      "DOCUMENT_SINGLE": "documentSingle",
+      "ELLIPSE": "ellipse",
+      "ENG_DATABASE": "engDatabase",
+      "ENG_FILE": "engFile",
+      "ENG_FOLDER": "engFolder",
+      "ENG_QUEUE": "engQueue",
+      "HEXAGON": "hexagon",
+      "INTERNAL_STORAGE": "internalStorage",
+      "MANUAL_INPUT": "manualInput",
+      "OCTAGON": "octagon",
+      "OR": "or",
+      "PARALLELOGRAM_LEFT": "parallelogramLeft",
+      "PARALLELOGRAM_RIGHT": "parallelogramRight",
+      "PENTAGON": "pentagon",
+      "PLUS": "plus",
+      "PREDEFINED_PROCESS": "predefinedProcess",
+      "ROUNDED_RECTANGLE": "roundedRectangle",
+      "SHIELD": "shield",
+      "SPEECH_BUBBLE": "speechBubble",
+      "SQUARE": "square",
+      "STAR": "star",
+      "SUMMING_JUNCTION": "summingJunction",
+      "TRAPEZOID": "trapezoid",
+      "TRIANGLE_DOWN": "triangleDown",
+      "TRIANGLE_UP": "triangleUp"
+    },
+    "Figma.ShapeWithTextNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.ShapeWithTextNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.SimpleTransition.TypeValue": {
+      "DISSOLVE": "dissolve",
+      "SCROLL_ANIMATE": "scrollAnimate",
+      "SMART_ANIMATE": "smartAnimate"
+    },
+    "Figma.SliceNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.SolidPaint.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.SolidPaint.TypeValue": {
+      "SOLID": "solid"
+    },
+    "Figma.StarNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.StarNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.StarNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.StarNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.StarNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.StarNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.StarNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.StarNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.StarNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.StarNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.StarNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.StarNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.StarNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.StickyNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.StickyNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.StickyNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.StickyNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.StickyNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.StickyNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.StickyNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.StickyNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.StickyNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.Style.StyleType": {
+      "EFFECT": "effect",
+      "FILL": "fill",
+      "GRID": "grid",
+      "TEXT": "text"
+    },
+    "Figma.SubcanvasNode": {
+      "BooleanOperationNode": "booleanOperationNode",
+      "ComponentNode": "componentNode",
+      "ComponentSetNode": "componentSetNode",
+      "ConnectorNode": "connectorNode",
+      "EllipseNode": "ellipseNode",
+      "EmbedNode": "embedNode",
+      "FrameNode": "frameNode",
+      "GroupNode": "groupNode",
+      "InstanceNode": "instanceNode",
+      "LineNode": "lineNode",
+      "LinkUnfurlNode": "linkUnfurlNode",
+      "RectangleNode": "rectangleNode",
+      "RegularPolygonNode": "regularPolygonNode",
+      "SectionNode": "sectionNode",
+      "ShapeWithTextNode": "shapeWithTextNode",
+      "SliceNode": "sliceNode",
+      "StarNode": "starNode",
+      "StickyNode": "stickyNode",
+      "TableCellNode": "tableCellNode",
+      "TableNode": "tableNode",
+      "TextNode": "textNode",
+      "TextPathNode": "textPathNode",
+      "TransformGroupNode": "transformGroupNode",
+      "VectorNode": "vectorNode",
+      "WashiTapeNode": "washiTapeNode",
+      "WidgetNode": "widgetNode"
+    },
+    "Figma.TableCellNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.TableCellNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.TableCellNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.TableCellNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.TableCellNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.TableCellNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.TableCellNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.TableNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.TableNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.TableNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.TableNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.TableNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.TableNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.TableNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.TableNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.TableNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.TableNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.Team.OrgDiscoverability": {
+      "discoverable": "discoverable",
+      "hidden": "hidden"
+    },
+    "Figma.Team.SharingAudienceControl": {
+      "invite_only": "inviteOnly",
+      "org_edit": "orgEdit",
+      "org_view": "orgView",
+      "workspace_edit": "workspaceEdit",
+      "workspace_view": "workspaceView"
+    },
+    "Figma.TextNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.TextNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.TextNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.TextNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.TextNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.TextNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.TextNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.TextNode.LineTypes": {
+      "NONE": "none",
+      "ORDERED": "ordered",
+      "UNORDERED": "unordered"
+    },
+    "Figma.TextNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.TextNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.TextNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.TextNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.TextNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.TextNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.TextPathNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.TextPathNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.TextPathNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.TextPathNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.TextPathNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.TextPathNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.TextPathNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.TextPathNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.TextPathNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.TextPathNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.TextPathNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.TextPathNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.TextPathNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.TextPathTypeStyle.SemanticItalic": {
+      "ITALIC": "italic",
+      "NORMAL": "normal"
+    },
+    "Figma.TextPathTypeStyle.SemanticWeight": {
+      "BOLD": "bold",
+      "NORMAL": "normal"
+    },
+    "Figma.TextPathTypeStyle.TextAlignHorizontal": {
+      "CENTER": "center",
+      "JUSTIFIED": "justified",
+      "LEFT": "left",
+      "RIGHT": "right"
+    },
+    "Figma.TextPathTypeStyle.TextAlignVertical": {
+      "BOTTOM": "bottom",
+      "CENTER": "center",
+      "TOP": "top"
+    },
+    "Figma.TextPathTypeStyle.TextCase": {
+      "LOWER": "lower",
+      "ORIGINAL": "original",
+      "SMALL_CAPS": "smallCaps",
+      "SMALL_CAPS_FORCED": "smallCapsForced",
+      "TITLE": "title",
+      "UPPER": "upper"
+    },
+    "Figma.TextureEffect.TypeValue": {
+      "TEXTURE": "texture"
+    },
+    "Figma.TransformGroupNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.TransformGroupNode.CounterAxisAlignContent": {
+      "AUTO": "auto",
+      "SPACE_BETWEEN": "spaceBetween"
+    },
+    "Figma.TransformGroupNode.CounterAxisAlignItems": {
+      "BASELINE": "baseline",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.TransformGroupNode.CounterAxisSizingMode": {
+      "AUTO": "auto",
+      "FIXED": "fixed"
+    },
+    "Figma.TransformGroupNode.DevStatus.TypeValue": {
+      "COMPLETED": "completed",
+      "NONE": "none",
+      "READY_FOR_DEV": "readyForDev"
+    },
+    "Figma.TransformGroupNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.TransformGroupNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.TransformGroupNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.TransformGroupNode.LayoutMode": {
+      "GRID": "grid",
+      "HORIZONTAL": "horizontal",
+      "NONE": "none",
+      "VERTICAL": "vertical"
+    },
+    "Figma.TransformGroupNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.TransformGroupNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.TransformGroupNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.TransformGroupNode.LayoutWrap": {
+      "NO_WRAP": "noWrap",
+      "WRAP": "wrap"
+    },
+    "Figma.TransformGroupNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.TransformGroupNode.OverflowDirection": {
+      "HORIZONTAL_AND_VERTICAL_SCROLLING": "horizontalAndVerticalScrolling",
+      "HORIZONTAL_SCROLLING": "horizontalScrolling",
+      "NONE": "none",
+      "VERTICAL_SCROLLING": "verticalScrolling"
+    },
+    "Figma.TransformGroupNode.PrimaryAxisAlignItems": {
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min",
+      "SPACE_BETWEEN": "spaceBetween"
+    },
+    "Figma.TransformGroupNode.PrimaryAxisSizingMode": {
+      "AUTO": "auto",
+      "FIXED": "fixed"
+    },
+    "Figma.TransformGroupNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.TransformGroupNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.TransformGroupNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.TransformGroupNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.TransformGroupNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.Transition": {
+      "DirectionalTransition": "directionalTransition",
+      "SimpleTransition": "simpleTransition"
+    },
+    "Figma.Trigger": {
+      "AfterTimeoutTrigger": "afterTimeoutTrigger",
+      "OnKeyDownTrigger": "onKeyDownTrigger",
+      "OnMediaHitTrigger": "onMediaHitTrigger",
+      "object": "object",
+      "object 2": "delay",
+      "object(type=ON_MEDIA_END)": "onMediaEnd"
+    },
+    "Figma.Trigger.Delay.TypeValue": {
+      "MOUSE_DOWN": "mouseDown",
+      "MOUSE_ENTER": "mouseEnter",
+      "MOUSE_LEAVE": "mouseLeave",
+      "MOUSE_UP": "mouseUp"
+    },
+    "Figma.Trigger.Object.TypeValue": {
+      "ON_CLICK": "onClick",
+      "ON_DRAG": "onDrag",
+      "ON_HOVER": "onHover",
+      "ON_PRESS": "onPress"
+    },
+    "Figma.Trigger.OnMediaEnd.TypeValue": {
+      "ON_MEDIA_END": "onMediaEnd"
+    },
+    "Figma.TypeStyle.FontVariantPosition": {
+      "NORMAL": "normal",
+      "SUB": "sub",
+      "SUPER": "super"
+    },
+    "Figma.TypeStyle.LineHeightUnit": {
+      "FONT_SIZE_%": "fontSize",
+      "INTRINSIC_%": "intrinsic",
+      "PIXELS": "pixels"
+    },
+    "Figma.TypeStyle.SemanticItalic": {
+      "ITALIC": "italic",
+      "NORMAL": "normal"
+    },
+    "Figma.TypeStyle.SemanticWeight": {
+      "BOLD": "bold",
+      "NORMAL": "normal"
+    },
+    "Figma.TypeStyle.TextAlignHorizontal": {
+      "CENTER": "center",
+      "JUSTIFIED": "justified",
+      "LEFT": "left",
+      "RIGHT": "right"
+    },
+    "Figma.TypeStyle.TextAlignVertical": {
+      "BOTTOM": "bottom",
+      "CENTER": "center",
+      "TOP": "top"
+    },
+    "Figma.TypeStyle.TextAutoResize": {
+      "HEIGHT": "height",
+      "NONE": "none",
+      "TRUNCATE": "truncate",
+      "WIDTH_AND_HEIGHT": "widthAndHeight"
+    },
+    "Figma.TypeStyle.TextCase": {
+      "LOWER": "lower",
+      "ORIGINAL": "original",
+      "SMALL_CAPS": "smallCaps",
+      "SMALL_CAPS_FORCED": "smallCapsForced",
+      "TITLE": "title",
+      "UPPER": "upper"
+    },
+    "Figma.TypeStyle.TextDecoration": {
+      "NONE": "none",
+      "STRIKETHROUGH": "strikethrough",
+      "UNDERLINE": "underline"
+    },
+    "Figma.TypeStyle.TextTruncation": {
+      "DISABLED": "disabled",
+      "ENDING": "ending"
+    },
+    "Figma.UpdateMediaRuntimeAction": {
+      "object(mediaAction=SKIP_TO,type=UPDATE_MEDIA_RUNTIME)": "newTimestamp",
+      "object(type=UPDATE_MEDIA_RUNTIME)": "updateMediaRuntime",
+      "object(type=UPDATE_MEDIA_RUNTIME) 2": "amountToSkip"
+    },
+    "Figma.UpdateMediaRuntimeAction.AmountToSkip.MediaAction": {
+      "SKIP_BACKWARD": "skipBackward",
+      "SKIP_FORWARD": "skipForward"
+    },
+    "Figma.UpdateMediaRuntimeAction.AmountToSkip.TypeValue": {
+      "UPDATE_MEDIA_RUNTIME": "updateMediaRuntime"
+    },
+    "Figma.UpdateMediaRuntimeAction.NewTimestamp.MediaAction": {
+      "SKIP_TO": "skipTo"
+    },
+    "Figma.UpdateMediaRuntimeAction.NewTimestamp.TypeValue": {
+      "UPDATE_MEDIA_RUNTIME": "updateMediaRuntime"
+    },
+    "Figma.UpdateMediaRuntimeAction.UpdateMediaRuntime.MediaAction": {
+      "MUTE": "mute",
+      "PAUSE": "pause",
+      "PLAY": "play",
+      "TOGGLE_MUTE_UNMUTE": "toggleMuteUnmute",
+      "TOGGLE_PLAY_PAUSE": "togglePlayPause",
+      "UNMUTE": "unmute"
+    },
+    "Figma.UpdateMediaRuntimeAction.UpdateMediaRuntime.TypeValue": {
+      "UPDATE_MEDIA_RUNTIME": "updateMediaRuntime"
+    },
+    "Figma.VariableAlias.TypeValue": {
+      "VARIABLE_ALIAS": "variableAlias"
+    },
+    "Figma.VariableChange": {
+      "VariableCreate": "variableCreate",
+      "VariableDelete": "variableDelete",
+      "VariableUpdate": "variableUpdate"
+    },
+    "Figma.VariableCollectionChange": {
+      "VariableCollectionCreate": "variableCollectionCreate",
+      "VariableCollectionDelete": "variableCollectionDelete",
+      "VariableCollectionUpdate": "variableCollectionUpdate"
+    },
+    "Figma.VariableCollectionCreate.Action": {
+      "CREATE": "create"
+    },
+    "Figma.VariableCollectionDelete.Action": {
+      "DELETE": "delete"
+    },
+    "Figma.VariableCollectionUpdate.Action": {
+      "UPDATE": "update"
+    },
+    "Figma.VariableComposedColor": {
+      "object": "object",
+      "object 2": "object2"
+    },
+    "Figma.VariableComposedColor.Object.Color": {
+      "RGB": "rgb",
+      "RGBA": "rgba"
+    },
+    "Figma.VariableComposedColor.Object2.Opacity": {
+      "VariableAlias": "variableAlias",
+      "number": "number"
+    },
+    "Figma.VariableCreate.Action": {
+      "CREATE": "create"
+    },
+    "Figma.VariableCreate.ResolvedType": {
+      "BOOLEAN": "boolean",
+      "COLOR": "color",
+      "FLOAT": "float",
+      "STRING": "string"
+    },
+    "Figma.VariableCreate.Scopes": {
+      "ALL_FILLS": "allFills",
+      "ALL_SCOPES": "allScopes",
+      "COLOR_OPACITY": "colorOpacity",
+      "CORNER_RADIUS": "cornerRadius",
+      "EFFECT_COLOR": "effectColor",
+      "EFFECT_FLOAT": "effectFloat",
+      "FONT_FAMILY": "fontFamily",
+      "FONT_SIZE": "fontSize",
+      "FONT_STYLE": "fontStyle",
+      "FONT_VARIATIONS": "fontVariations",
+      "FONT_WEIGHT": "fontWeight",
+      "FRAME_FILL": "frameFill",
+      "GAP": "gap",
+      "LETTER_SPACING": "letterSpacing",
+      "LINE_HEIGHT": "lineHeight",
+      "OPACITY": "opacity",
+      "PARAGRAPH_INDENT": "paragraphIndent",
+      "PARAGRAPH_SPACING": "paragraphSpacing",
+      "SHAPE_FILL": "shapeFill",
+      "STROKE_COLOR": "strokeColor",
+      "STROKE_FLOAT": "strokeFloat",
+      "TEXT_CONTENT": "textContent",
+      "TEXT_FILL": "textFill",
+      "WIDTH_HEIGHT": "widthHeight"
+    },
+    "Figma.VariableData.ResolvedType": {
+      "BOOLEAN": "boolean",
+      "COLOR": "color",
+      "FLOAT": "float",
+      "STRING": "string"
+    },
+    "Figma.VariableData.TypeValue": {
+      "BOOLEAN": "boolean",
+      "COLOR": "color",
+      "EXPRESSION": "expression",
+      "FLOAT": "float",
+      "STRING": "string",
+      "VARIABLE_ALIAS": "variableAlias"
+    },
+    "Figma.VariableData.Value": {
+      "Expression": "expression",
+      "RGB": "rgb",
+      "RGBA": "rgba",
+      "VariableAlias": "variableAlias",
+      "boolean": "flag",
+      "number": "number",
+      "string": "text"
+    },
+    "Figma.VariableDelete.Action": {
+      "DELETE": "delete"
+    },
+    "Figma.VariableModeChange": {
+      "VariableModeCreate": "variableModeCreate",
+      "VariableModeDelete": "variableModeDelete",
+      "VariableModeUpdate": "variableModeUpdate"
+    },
+    "Figma.VariableModeCreate.Action": {
+      "CREATE": "create"
+    },
+    "Figma.VariableModeDelete.Action": {
+      "DELETE": "delete"
+    },
+    "Figma.VariableModeUpdate.Action": {
+      "UPDATE": "update"
+    },
+    "Figma.VariableUpdate.Action": {
+      "UPDATE": "update"
+    },
+    "Figma.VariableUpdate.Scopes": {
+      "ALL_FILLS": "allFills",
+      "ALL_SCOPES": "allScopes",
+      "COLOR_OPACITY": "colorOpacity",
+      "CORNER_RADIUS": "cornerRadius",
+      "EFFECT_COLOR": "effectColor",
+      "EFFECT_FLOAT": "effectFloat",
+      "FONT_FAMILY": "fontFamily",
+      "FONT_SIZE": "fontSize",
+      "FONT_STYLE": "fontStyle",
+      "FONT_VARIATIONS": "fontVariations",
+      "FONT_WEIGHT": "fontWeight",
+      "FRAME_FILL": "frameFill",
+      "GAP": "gap",
+      "LETTER_SPACING": "letterSpacing",
+      "LINE_HEIGHT": "lineHeight",
+      "OPACITY": "opacity",
+      "PARAGRAPH_INDENT": "paragraphIndent",
+      "PARAGRAPH_SPACING": "paragraphSpacing",
+      "SHAPE_FILL": "shapeFill",
+      "STROKE_COLOR": "strokeColor",
+      "STROKE_FLOAT": "strokeFloat",
+      "TEXT_CONTENT": "textContent",
+      "TEXT_FILL": "textFill",
+      "WIDTH_HEIGHT": "widthHeight"
+    },
+    "Figma.VariableValue": {
+      "RGB": "rgb",
+      "RGBA": "rgba",
+      "VariableAlias": "variableAlias",
+      "VariableComposedColor": "any",
+      "boolean": "flag",
+      "number": "number",
+      "string": "text"
+    },
+    "Figma.VectorNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.VectorNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.VectorNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.VectorNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.VectorNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.VectorNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.VectorNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.VectorNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.VectorNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.VectorNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.VectorNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.VectorNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.VectorNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.WashiTapeNode.BlendMode": {
+      "COLOR": "color",
+      "COLOR_BURN": "colorBurn",
+      "COLOR_DODGE": "colorDodge",
+      "DARKEN": "darken",
+      "DIFFERENCE": "difference",
+      "EXCLUSION": "exclusion",
+      "HARD_LIGHT": "hardLight",
+      "HUE": "hue",
+      "LIGHTEN": "lighten",
+      "LINEAR_BURN": "linearBurn",
+      "LINEAR_DODGE": "linearDodge",
+      "LUMINOSITY": "luminosity",
+      "MULTIPLY": "multiply",
+      "NORMAL": "normal",
+      "OVERLAY": "overlay",
+      "PASS_THROUGH": "passThrough",
+      "SATURATION": "saturation",
+      "SCREEN": "screen",
+      "SOFT_LIGHT": "softLight"
+    },
+    "Figma.WashiTapeNode.GridChildHorizontalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.WashiTapeNode.GridChildVerticalAlign": {
+      "AUTO": "auto",
+      "CENTER": "center",
+      "MAX": "max",
+      "MIN": "min"
+    },
+    "Figma.WashiTapeNode.LayoutAlign": {
+      "CENTER": "center",
+      "INHERIT": "inherit",
+      "MAX": "max",
+      "MIN": "min",
+      "STRETCH": "stretch"
+    },
+    "Figma.WashiTapeNode.LayoutPositioning": {
+      "ABSOLUTE": "absolute",
+      "AUTO": "auto"
+    },
+    "Figma.WashiTapeNode.LayoutSizingHorizontal": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.WashiTapeNode.LayoutSizingVertical": {
+      "FILL": "fill",
+      "FIXED": "fixed",
+      "HUG": "hug"
+    },
+    "Figma.WashiTapeNode.MaskType": {
+      "ALPHA": "alpha",
+      "LUMINANCE": "luminance",
+      "VECTOR": "vector"
+    },
+    "Figma.WashiTapeNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    },
+    "Figma.WashiTapeNode.StrokeAlign": {
+      "CENTER": "center",
+      "INSIDE": "inside",
+      "OUTSIDE": "outside"
+    },
+    "Figma.WashiTapeNode.StrokeCap": {
+      "CIRCLE_FILLED": "circleFilled",
+      "DIAMOND_FILLED": "diamondFilled",
+      "LINE_ARROW": "lineArrow",
+      "NONE": "none",
+      "ROUND": "round",
+      "SQUARE": "square",
+      "TRIANGLE_ARROW": "triangleArrow",
+      "TRIANGLE_FILLED": "triangleFilled",
+      "WASHI_TAPE_1": "washiTape1",
+      "WASHI_TAPE_2": "washiTape2",
+      "WASHI_TAPE_3": "washiTape3",
+      "WASHI_TAPE_4": "washiTape4",
+      "WASHI_TAPE_5": "washiTape5",
+      "WASHI_TAPE_6": "washiTape6"
+    },
+    "Figma.WashiTapeNode.StrokeJoin": {
+      "BEVEL": "bevel",
+      "MITER": "miter",
+      "ROUND": "round"
+    },
+    "Figma.WashiTapeNode.TransitionEasing": {
+      "BOUNCY": "bouncy",
+      "CUSTOM_CUBIC_BEZIER": "customCubicBezier",
+      "CUSTOM_SPRING": "customSpring",
+      "EASE_IN": "easeIn",
+      "EASE_IN_AND_OUT": "easeInAndOut",
+      "EASE_IN_AND_OUT_BACK": "easeInAndOutBack",
+      "EASE_IN_BACK": "easeInBack",
+      "EASE_OUT": "easeOut",
+      "EASE_OUT_BACK": "easeOutBack",
+      "GENTLE": "gentle",
+      "LINEAR": "linear",
+      "QUICK": "quick",
+      "SLOW": "slow"
+    },
+    "Figma.Webhook.EventType": {
+      "DEV_MODE_STATUS_UPDATE": "devModeStatusUpdate",
+      "FILE_COMMENT": "fileComment",
+      "FILE_DELETE": "fileDelete",
+      "FILE_UPDATE": "fileUpdate",
+      "FILE_VERSION_UPDATE": "fileVersionUpdate",
+      "LIBRARY_PUBLISH": "libraryPublish",
+      "PING": "ping"
+    },
+    "Figma.Webhook.Status": {
+      "ACTIVE": "active",
+      "PAUSED": "paused"
+    },
+    "Figma.WidgetNode.ScrollBehavior": {
+      "FIXED": "fixed",
+      "SCROLLS": "scrolls",
+      "STICKY_SCROLLS": "stickyScrolls"
+    }
+  },
+  "nested": [
+    "Figma.API.V1.ActivityLogs.Reply.List",
+    "Figma.API.V1.ActivityLogs.Reply.List.Meta",
+    "Figma.API.V1.ActivityLogs.Request.ListQuery",
+    "Figma.API.V1.ActivityLogs.Request.ListQuery.Order",
+    "Figma.API.V1.AiUsage.Daily.Reply.List",
+    "Figma.API.V1.AiUsage.Daily.Request.ListQuery",
+    "Figma.API.V1.Analytics.Libraries.Component.Actions.Reply.List",
+    "Figma.API.V1.Analytics.Libraries.Component.Actions.Reply.List.Rows",
+    "Figma.API.V1.Analytics.Libraries.Component.Actions.Request.ListQuery",
+    "Figma.API.V1.Analytics.Libraries.Component.Actions.Request.ListQuery.GroupBy",
+    "Figma.API.V1.Analytics.Libraries.Component.Usages.Reply.List",
+    "Figma.API.V1.Analytics.Libraries.Component.Usages.Reply.List.Rows",
+    "Figma.API.V1.Analytics.Libraries.Component.Usages.Request.ListQuery",
+    "Figma.API.V1.Analytics.Libraries.Component.Usages.Request.ListQuery.GroupBy",
+    "Figma.API.V1.Analytics.Libraries.Style.Actions.Reply.List",
+    "Figma.API.V1.Analytics.Libraries.Style.Actions.Reply.List.Rows",
+    "Figma.API.V1.Analytics.Libraries.Style.Actions.Request.ListQuery",
+    "Figma.API.V1.Analytics.Libraries.Style.Actions.Request.ListQuery.GroupBy",
+    "Figma.API.V1.Analytics.Libraries.Style.Usages.Reply.List",
+    "Figma.API.V1.Analytics.Libraries.Style.Usages.Reply.List.Rows",
+    "Figma.API.V1.Analytics.Libraries.Style.Usages.Request.ListQuery",
+    "Figma.API.V1.Analytics.Libraries.Style.Usages.Request.ListQuery.GroupBy",
+    "Figma.API.V1.Analytics.Libraries.Variable.Actions.Reply.List",
+    "Figma.API.V1.Analytics.Libraries.Variable.Actions.Reply.List.Rows",
+    "Figma.API.V1.Analytics.Libraries.Variable.Actions.Request.ListQuery",
+    "Figma.API.V1.Analytics.Libraries.Variable.Actions.Request.ListQuery.GroupBy",
+    "Figma.API.V1.Analytics.Libraries.Variable.Usages.Reply.List",
+    "Figma.API.V1.Analytics.Libraries.Variable.Usages.Reply.List.Rows",
+    "Figma.API.V1.Analytics.Libraries.Variable.Usages.Request.ListQuery",
+    "Figma.API.V1.Analytics.Libraries.Variable.Usages.Request.ListQuery.GroupBy",
+    "Figma.API.V1.ComponentSets.Reply.Get",
+    "Figma.API.V1.ComponentSets.Reply.Get.Error",
+    "Figma.API.V1.Components.Reply.Get",
+    "Figma.API.V1.Components.Reply.Get.Error",
+    "Figma.API.V1.DevResources.Reply.Create",
+    "Figma.API.V1.DevResources.Reply.Create.Errors",
+    "Figma.API.V1.DevResources.Reply.Update",
+    "Figma.API.V1.DevResources.Reply.Update.Errors",
+    "Figma.API.V1.DevResources.Request.Create",
+    "Figma.API.V1.DevResources.Request.Create.DevResources",
+    "Figma.API.V1.DevResources.Request.Update",
+    "Figma.API.V1.DevResources.Request.Update.DevResources",
+    "Figma.API.V1.DeveloperLogs.Reply.Create",
+    "Figma.API.V1.DeveloperLogs.Reply.Create.Error",
+    "Figma.API.V1.DeveloperLogs.Reply.Create.Meta",
+    "Figma.API.V1.DeveloperLogs.Request.Create",
+    "Figma.API.V1.DeveloperLogs.Request.Create.DateRange",
+    "Figma.API.V1.DeveloperLogs.Request.Create.EventSource",
+    "Figma.API.V1.DeveloperLogs.Request.Create.TokenType",
+    "Figma.API.V1.Files.Comments.Reactions.Reply.Create",
+    "Figma.API.V1.Files.Comments.Reactions.Reply.Create.Error",
+    "Figma.API.V1.Files.Comments.Reactions.Reply.Delete",
+    "Figma.API.V1.Files.Comments.Reactions.Reply.Delete.Error",
+    "Figma.API.V1.Files.Comments.Reactions.Reply.List",
+    "Figma.API.V1.Files.Comments.Reactions.Request.Create",
+    "Figma.API.V1.Files.Comments.Reactions.Request.DeleteQuery",
+    "Figma.API.V1.Files.Comments.Reactions.Request.ListQuery",
+    "Figma.API.V1.Files.Comments.Reply.Delete",
+    "Figma.API.V1.Files.Comments.Reply.Delete.Error",
+    "Figma.API.V1.Files.Comments.Reply.List",
+    "Figma.API.V1.Files.Comments.Request.Create",
+    "Figma.API.V1.Files.Comments.Request.Create.ClientMeta",
+    "Figma.API.V1.Files.Comments.Request.ListQuery",
+    "Figma.API.V1.Files.ComponentSets.Reply.List",
+    "Figma.API.V1.Files.ComponentSets.Reply.List.Error",
+    "Figma.API.V1.Files.ComponentSets.Reply.List.Meta",
+    "Figma.API.V1.Files.Components.Reply.List",
+    "Figma.API.V1.Files.Components.Reply.List.Error",
+    "Figma.API.V1.Files.Components.Reply.List.Meta",
+    "Figma.API.V1.Files.DevResources.Reply.List",
+    "Figma.API.V1.Files.DevResources.Request.ListQuery",
+    "Figma.API.V1.Files.Images.Reply.Get",
+    "Figma.API.V1.Files.Images.Reply.Get.Error",
+    "Figma.API.V1.Files.Images.Reply.Get.Meta",
+    "Figma.API.V1.Files.Meta.Reply.Get",
+    "Figma.API.V1.Files.Meta.Reply.Get.File",
+    "Figma.API.V1.Files.Meta.Reply.Get.File.EditorType",
+    "Figma.API.V1.Files.Meta.Reply.Get.File.LinkAccess",
+    "Figma.API.V1.Files.Meta.Reply.Get.File.Role",
+    "Figma.API.V1.Files.Nodes.Reply.Get",
+    "Figma.API.V1.Files.Nodes.Reply.Get.EditorType",
+    "Figma.API.V1.Files.Nodes.Reply.Get.Nodes",
+    "Figma.API.V1.Files.Nodes.Reply.Get.Role",
+    "Figma.API.V1.Files.Nodes.Request.GetQuery",
+    "Figma.API.V1.Files.Reply.Duplicate",
+    "Figma.API.V1.Files.Reply.Duplicate.EditorType",
+    "Figma.API.V1.Files.Reply.Get",
+    "Figma.API.V1.Files.Reply.Get.Branches",
+    "Figma.API.V1.Files.Reply.Get.EditorType",
+    "Figma.API.V1.Files.Reply.Get.Role",
+    "Figma.API.V1.Files.Request.Duplicate",
+    "Figma.API.V1.Files.Request.GetQuery",
+    "Figma.API.V1.Files.Styles.Reply.List",
+    "Figma.API.V1.Files.Styles.Reply.List.Error",
+    "Figma.API.V1.Files.Styles.Reply.List.Meta",
+    "Figma.API.V1.Files.Variables.Local.Reply.Get",
+    "Figma.API.V1.Files.Variables.Local.Reply.Get.Error",
+    "Figma.API.V1.Files.Variables.Local.Reply.Get.Meta",
+    "Figma.API.V1.Files.Variables.Published.Reply.Get",
+    "Figma.API.V1.Files.Variables.Published.Reply.Get.Error",
+    "Figma.API.V1.Files.Variables.Published.Reply.Get.Meta",
+    "Figma.API.V1.Files.Variables.Reply.Update",
+    "Figma.API.V1.Files.Variables.Reply.Update.Error",
+    "Figma.API.V1.Files.Variables.Reply.Update.Meta",
+    "Figma.API.V1.Files.Variables.Request.Update",
+    "Figma.API.V1.Files.Versions.Reply.List",
+    "Figma.API.V1.Files.Versions.Request.ListQuery",
+    "Figma.API.V1.Images.Reply.Get",
+    "Figma.API.V1.Images.Request.GetQuery",
+    "Figma.API.V1.Images.Request.GetQuery.Format",
+    "Figma.API.V1.Me.Reply.Get",
+    "Figma.API.V1.Oembed.Reply.Get",
+    "Figma.API.V1.Oembed.Request.GetQuery",
+    "Figma.API.V1.Payments.Reply.Get",
+    "Figma.API.V1.Payments.Reply.Get.Error",
+    "Figma.API.V1.Payments.Request.GetQuery",
+    "Figma.API.V1.Projects.Files.Reply.List",
+    "Figma.API.V1.Projects.Files.Reply.List.Files",
+    "Figma.API.V1.Projects.Files.Request.ListQuery",
+    "Figma.API.V1.Projects.Meta.Reply.Get",
+    "Figma.API.V1.Styles.Reply.Get",
+    "Figma.API.V1.Styles.Reply.Get.Error",
+    "Figma.API.V1.Teams.ComponentSets.Reply.List",
+    "Figma.API.V1.Teams.ComponentSets.Reply.List.Error",
+    "Figma.API.V1.Teams.ComponentSets.Reply.List.Meta",
+    "Figma.API.V1.Teams.ComponentSets.Request.ListQuery",
+    "Figma.API.V1.Teams.Components.Reply.List",
+    "Figma.API.V1.Teams.Components.Reply.List.Error",
+    "Figma.API.V1.Teams.Components.Reply.List.Meta",
+    "Figma.API.V1.Teams.Components.Request.ListQuery",
+    "Figma.API.V1.Teams.Projects.Reply.List",
+    "Figma.API.V1.Teams.Reply.CreateFolder",
+    "Figma.API.V1.Teams.Reply.CreateFolder.SharingAudienceControl",
+    "Figma.API.V1.Teams.Reply.Invite",
+    "Figma.API.V1.Teams.Reply.Invite.Errors",
+    "Figma.API.V1.Teams.Reply.Invite.Invites",
+    "Figma.API.V1.Teams.Reply.Invite.Invites.Role",
+    "Figma.API.V1.Teams.Request.Create",
+    "Figma.API.V1.Teams.Request.Create.OrgDiscoverability",
+    "Figma.API.V1.Teams.Request.Create.SharingAudienceControl",
+    "Figma.API.V1.Teams.Request.CreateFolder",
+    "Figma.API.V1.Teams.Request.CreateFolder.SharingAudienceControl",
+    "Figma.API.V1.Teams.Request.Invite",
+    "Figma.API.V1.Teams.Request.Invite.Role",
+    "Figma.API.V1.Teams.Styles.Reply.List",
+    "Figma.API.V1.Teams.Styles.Reply.List.Error",
+    "Figma.API.V1.Teams.Styles.Reply.List.Meta",
+    "Figma.API.V1.Teams.Styles.Request.ListQuery",
+    "Figma.API.V2.Folders.Files.Reply.List",
+    "Figma.API.V2.Folders.Files.Reply.List.Files",
+    "Figma.API.V2.Folders.Files.Reply.List.Files.Branches",
+    "Figma.API.V2.Folders.Files.Request.ListQuery",
+    "Figma.API.V2.Folders.Folders.Reply.List",
+    "Figma.API.V2.Folders.Meta.Reply.Get",
+    "Figma.API.V2.Teams.Folders.Reply.List",
+    "Figma.API.V2.Teams.Webhooks.Reply.List",
+    "Figma.API.V2.Webhooks.Reply.List",
+    "Figma.API.V2.Webhooks.Request.Create",
+    "Figma.API.V2.Webhooks.Request.Create.EventType",
+    "Figma.API.V2.Webhooks.Request.Create.Status",
+    "Figma.API.V2.Webhooks.Request.ListQuery",
+    "Figma.API.V2.Webhooks.Request.Update",
+    "Figma.API.V2.Webhooks.Request.Update.EventType",
+    "Figma.API.V2.Webhooks.Request.Update.Status",
+    "Figma.API.V2.Webhooks.Requests.Reply.List",
+    "Figma.Action.Object",
+    "Figma.Action.Object.TypeValue",
+    "Figma.ActivityLog.Action",
+    "Figma.ActivityLog.Actor",
+    "Figma.ActivityLog.Context",
+    "Figma.ActivityLog.Entity",
+    "Figma.ActivityLogFileEntity.EditorType",
+    "Figma.ActivityLogFileEntity.LinkAccess",
+    "Figma.ActivityLogFileEntity.ProtoLinkAccess",
+    "Figma.ActivityLogFileEntity.TypeValue",
+    "Figma.ActivityLogFileRepoEntity.TypeValue",
+    "Figma.ActivityLogOrgEntity.TypeValue",
+    "Figma.ActivityLogPluginEntity.EditorType",
+    "Figma.ActivityLogPluginEntity.TypeValue",
+    "Figma.ActivityLogProjectEntity.TypeValue",
+    "Figma.ActivityLogTeamEntity.TypeValue",
+    "Figma.ActivityLogUserEntity.TypeValue",
+    "Figma.ActivityLogWidgetEntity.EditorType",
+    "Figma.ActivityLogWidgetEntity.TypeValue",
+    "Figma.ActivityLogWorkspaceEntity.TypeValue",
+    "Figma.AfterTimeoutTrigger.TypeValue",
+    "Figma.AiUsageDailyRow.EditorType",
+    "Figma.BooleanOperationNode.BlendMode",
+    "Figma.BooleanOperationNode.BooleanOperation",
+    "Figma.BooleanOperationNode.BoundVariables",
+    "Figma.BooleanOperationNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.BooleanOperationNode.BoundVariables.RectangleCornerRadii",
+    "Figma.BooleanOperationNode.BoundVariables.Size",
+    "Figma.BooleanOperationNode.GridChildHorizontalAlign",
+    "Figma.BooleanOperationNode.GridChildVerticalAlign",
+    "Figma.BooleanOperationNode.LayoutAlign",
+    "Figma.BooleanOperationNode.LayoutPositioning",
+    "Figma.BooleanOperationNode.LayoutSizingHorizontal",
+    "Figma.BooleanOperationNode.LayoutSizingVertical",
+    "Figma.BooleanOperationNode.MaskType",
+    "Figma.BooleanOperationNode.ScrollBehavior",
+    "Figma.BooleanOperationNode.StrokeAlign",
+    "Figma.BooleanOperationNode.StrokeCap",
+    "Figma.BooleanOperationNode.StrokeJoin",
+    "Figma.BooleanOperationNode.TransitionEasing",
+    "Figma.CanvasNode.BoundVariables",
+    "Figma.CanvasNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.CanvasNode.BoundVariables.RectangleCornerRadii",
+    "Figma.CanvasNode.BoundVariables.Size",
+    "Figma.CanvasNode.ScrollBehavior",
+    "Figma.ColorStop.BoundVariables",
+    "Figma.Comment.ClientMeta",
+    "Figma.ComponentNode.BlendMode",
+    "Figma.ComponentNode.BoundVariables",
+    "Figma.ComponentNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.ComponentNode.BoundVariables.RectangleCornerRadii",
+    "Figma.ComponentNode.BoundVariables.Size",
+    "Figma.ComponentNode.CounterAxisAlignContent",
+    "Figma.ComponentNode.CounterAxisAlignItems",
+    "Figma.ComponentNode.CounterAxisSizingMode",
+    "Figma.ComponentNode.DevStatus",
+    "Figma.ComponentNode.DevStatus.TypeValue",
+    "Figma.ComponentNode.GridChildHorizontalAlign",
+    "Figma.ComponentNode.GridChildVerticalAlign",
+    "Figma.ComponentNode.LayoutAlign",
+    "Figma.ComponentNode.LayoutMode",
+    "Figma.ComponentNode.LayoutPositioning",
+    "Figma.ComponentNode.LayoutSizingHorizontal",
+    "Figma.ComponentNode.LayoutSizingVertical",
+    "Figma.ComponentNode.LayoutWrap",
+    "Figma.ComponentNode.MaskType",
+    "Figma.ComponentNode.OverflowDirection",
+    "Figma.ComponentNode.PrimaryAxisAlignItems",
+    "Figma.ComponentNode.PrimaryAxisSizingMode",
+    "Figma.ComponentNode.ScrollBehavior",
+    "Figma.ComponentNode.StrokeAlign",
+    "Figma.ComponentNode.StrokeCap",
+    "Figma.ComponentNode.StrokeJoin",
+    "Figma.ComponentNode.TransitionEasing",
+    "Figma.ComponentProperty.BoundVariables",
+    "Figma.ComponentProperty.TypeValue",
+    "Figma.ComponentProperty.Value",
+    "Figma.ComponentPropertyDefinition.DefaultValue",
+    "Figma.ComponentPropertyDefinition.TypeValue",
+    "Figma.ComponentSetNode.BlendMode",
+    "Figma.ComponentSetNode.BoundVariables",
+    "Figma.ComponentSetNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.ComponentSetNode.BoundVariables.RectangleCornerRadii",
+    "Figma.ComponentSetNode.BoundVariables.Size",
+    "Figma.ComponentSetNode.CounterAxisAlignContent",
+    "Figma.ComponentSetNode.CounterAxisAlignItems",
+    "Figma.ComponentSetNode.CounterAxisSizingMode",
+    "Figma.ComponentSetNode.DevStatus",
+    "Figma.ComponentSetNode.DevStatus.TypeValue",
+    "Figma.ComponentSetNode.GridChildHorizontalAlign",
+    "Figma.ComponentSetNode.GridChildVerticalAlign",
+    "Figma.ComponentSetNode.LayoutAlign",
+    "Figma.ComponentSetNode.LayoutMode",
+    "Figma.ComponentSetNode.LayoutPositioning",
+    "Figma.ComponentSetNode.LayoutSizingHorizontal",
+    "Figma.ComponentSetNode.LayoutSizingVertical",
+    "Figma.ComponentSetNode.LayoutWrap",
+    "Figma.ComponentSetNode.MaskType",
+    "Figma.ComponentSetNode.OverflowDirection",
+    "Figma.ComponentSetNode.PrimaryAxisAlignItems",
+    "Figma.ComponentSetNode.PrimaryAxisSizingMode",
+    "Figma.ComponentSetNode.ScrollBehavior",
+    "Figma.ComponentSetNode.StrokeAlign",
+    "Figma.ComponentSetNode.StrokeCap",
+    "Figma.ComponentSetNode.StrokeJoin",
+    "Figma.ComponentSetNode.TransitionEasing",
+    "Figma.ConditionalAction.TypeValue",
+    "Figma.ConnectorEndpoint.Magnet",
+    "Figma.ConnectorEndpoint.Magnet.MagnetValue",
+    "Figma.ConnectorEndpoint.Position",
+    "Figma.ConnectorNode.BlendMode",
+    "Figma.ConnectorNode.BoundVariables",
+    "Figma.ConnectorNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.ConnectorNode.BoundVariables.RectangleCornerRadii",
+    "Figma.ConnectorNode.BoundVariables.Size",
+    "Figma.ConnectorNode.ConnectorEndStrokeCap",
+    "Figma.ConnectorNode.ConnectorLineType",
+    "Figma.ConnectorNode.ConnectorStartStrokeCap",
+    "Figma.ConnectorNode.GridChildHorizontalAlign",
+    "Figma.ConnectorNode.GridChildVerticalAlign",
+    "Figma.ConnectorNode.LayoutAlign",
+    "Figma.ConnectorNode.LayoutPositioning",
+    "Figma.ConnectorNode.LayoutSizingHorizontal",
+    "Figma.ConnectorNode.LayoutSizingVertical",
+    "Figma.ConnectorNode.ScrollBehavior",
+    "Figma.ConnectorNode.StrokeAlign",
+    "Figma.ConnectorNode.StrokeJoin",
+    "Figma.Constraint.TypeValue",
+    "Figma.DeveloperLogAction.EventSource",
+    "Figma.DeveloperLogActor.TokenType",
+    "Figma.DeveloperLogResource.TypeValue",
+    "Figma.DirectionalTransition.Direction",
+    "Figma.DirectionalTransition.TypeValue",
+    "Figma.DocumentNode.BoundVariables",
+    "Figma.DocumentNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.DocumentNode.BoundVariables.RectangleCornerRadii",
+    "Figma.DocumentNode.BoundVariables.Size",
+    "Figma.DocumentNode.ScrollBehavior",
+    "Figma.DropShadowEffect.BlendMode",
+    "Figma.DropShadowEffect.BoundVariables",
+    "Figma.DropShadowEffect.TypeValue",
+    "Figma.DuotoneNoiseEffect.BlendMode",
+    "Figma.DuotoneNoiseEffect.NoiseType",
+    "Figma.DuotoneNoiseEffect.TypeValue",
+    "Figma.Easing.EasingFunctionCubicBezier",
+    "Figma.Easing.EasingFunctionSpring",
+    "Figma.Easing.TypeValue",
+    "Figma.EllipseNode.BlendMode",
+    "Figma.EllipseNode.BoundVariables",
+    "Figma.EllipseNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.EllipseNode.BoundVariables.RectangleCornerRadii",
+    "Figma.EllipseNode.BoundVariables.Size",
+    "Figma.EllipseNode.GridChildHorizontalAlign",
+    "Figma.EllipseNode.GridChildVerticalAlign",
+    "Figma.EllipseNode.LayoutAlign",
+    "Figma.EllipseNode.LayoutPositioning",
+    "Figma.EllipseNode.LayoutSizingHorizontal",
+    "Figma.EllipseNode.LayoutSizingVertical",
+    "Figma.EllipseNode.MaskType",
+    "Figma.EllipseNode.ScrollBehavior",
+    "Figma.EllipseNode.StrokeAlign",
+    "Figma.EllipseNode.StrokeCap",
+    "Figma.EllipseNode.StrokeJoin",
+    "Figma.EllipseNode.TransitionEasing",
+    "Figma.EmbedNode.BoundVariables",
+    "Figma.EmbedNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.EmbedNode.BoundVariables.RectangleCornerRadii",
+    "Figma.EmbedNode.BoundVariables.Size",
+    "Figma.EmbedNode.ScrollBehavior",
+    "Figma.ExportSetting.Format",
+    "Figma.Expression.ExpressionFunction",
+    "Figma.Folder.SharingAudienceControl",
+    "Figma.FrameInfo.ContainingComponentSet",
+    "Figma.FrameInfo.ContainingStateGroup",
+    "Figma.FrameNode.BlendMode",
+    "Figma.FrameNode.BoundVariables",
+    "Figma.FrameNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.FrameNode.BoundVariables.RectangleCornerRadii",
+    "Figma.FrameNode.BoundVariables.Size",
+    "Figma.FrameNode.CounterAxisAlignContent",
+    "Figma.FrameNode.CounterAxisAlignItems",
+    "Figma.FrameNode.CounterAxisSizingMode",
+    "Figma.FrameNode.DevStatus",
+    "Figma.FrameNode.DevStatus.TypeValue",
+    "Figma.FrameNode.GridChildHorizontalAlign",
+    "Figma.FrameNode.GridChildVerticalAlign",
+    "Figma.FrameNode.LayoutAlign",
+    "Figma.FrameNode.LayoutMode",
+    "Figma.FrameNode.LayoutPositioning",
+    "Figma.FrameNode.LayoutSizingHorizontal",
+    "Figma.FrameNode.LayoutSizingVertical",
+    "Figma.FrameNode.LayoutWrap",
+    "Figma.FrameNode.MaskType",
+    "Figma.FrameNode.OverflowDirection",
+    "Figma.FrameNode.PrimaryAxisAlignItems",
+    "Figma.FrameNode.PrimaryAxisSizingMode",
+    "Figma.FrameNode.ScrollBehavior",
+    "Figma.FrameNode.StrokeAlign",
+    "Figma.FrameNode.StrokeCap",
+    "Figma.FrameNode.StrokeJoin",
+    "Figma.FrameNode.TransitionEasing",
+    "Figma.FrameOffsetRegion.CommentPinCorner",
+    "Figma.GradientPaint.BlendMode",
+    "Figma.GradientPaint.TypeValue",
+    "Figma.GroupNode.BlendMode",
+    "Figma.GroupNode.BoundVariables",
+    "Figma.GroupNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.GroupNode.BoundVariables.RectangleCornerRadii",
+    "Figma.GroupNode.BoundVariables.Size",
+    "Figma.GroupNode.CounterAxisAlignContent",
+    "Figma.GroupNode.CounterAxisAlignItems",
+    "Figma.GroupNode.CounterAxisSizingMode",
+    "Figma.GroupNode.DevStatus",
+    "Figma.GroupNode.DevStatus.TypeValue",
+    "Figma.GroupNode.GridChildHorizontalAlign",
+    "Figma.GroupNode.GridChildVerticalAlign",
+    "Figma.GroupNode.LayoutAlign",
+    "Figma.GroupNode.LayoutMode",
+    "Figma.GroupNode.LayoutPositioning",
+    "Figma.GroupNode.LayoutSizingHorizontal",
+    "Figma.GroupNode.LayoutSizingVertical",
+    "Figma.GroupNode.LayoutWrap",
+    "Figma.GroupNode.MaskType",
+    "Figma.GroupNode.OverflowDirection",
+    "Figma.GroupNode.PrimaryAxisAlignItems",
+    "Figma.GroupNode.PrimaryAxisSizingMode",
+    "Figma.GroupNode.ScrollBehavior",
+    "Figma.GroupNode.StrokeAlign",
+    "Figma.GroupNode.StrokeCap",
+    "Figma.GroupNode.StrokeJoin",
+    "Figma.GroupNode.TransitionEasing",
+    "Figma.Hyperlink.TypeValue",
+    "Figma.ImagePaint.BlendMode",
+    "Figma.ImagePaint.ScaleMode",
+    "Figma.ImagePaint.TypeValue",
+    "Figma.InnerShadowEffect.BlendMode",
+    "Figma.InnerShadowEffect.BoundVariables",
+    "Figma.InstanceNode.BlendMode",
+    "Figma.InstanceNode.BoundVariables",
+    "Figma.InstanceNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.InstanceNode.BoundVariables.RectangleCornerRadii",
+    "Figma.InstanceNode.BoundVariables.Size",
+    "Figma.InstanceNode.CounterAxisAlignContent",
+    "Figma.InstanceNode.CounterAxisAlignItems",
+    "Figma.InstanceNode.CounterAxisSizingMode",
+    "Figma.InstanceNode.DevStatus",
+    "Figma.InstanceNode.DevStatus.TypeValue",
+    "Figma.InstanceNode.GridChildHorizontalAlign",
+    "Figma.InstanceNode.GridChildVerticalAlign",
+    "Figma.InstanceNode.LayoutAlign",
+    "Figma.InstanceNode.LayoutMode",
+    "Figma.InstanceNode.LayoutPositioning",
+    "Figma.InstanceNode.LayoutSizingHorizontal",
+    "Figma.InstanceNode.LayoutSizingVertical",
+    "Figma.InstanceNode.LayoutWrap",
+    "Figma.InstanceNode.MaskType",
+    "Figma.InstanceNode.OverflowDirection",
+    "Figma.InstanceNode.PrimaryAxisAlignItems",
+    "Figma.InstanceNode.PrimaryAxisSizingMode",
+    "Figma.InstanceNode.ScrollBehavior",
+    "Figma.InstanceNode.StrokeAlign",
+    "Figma.InstanceNode.StrokeCap",
+    "Figma.InstanceNode.StrokeJoin",
+    "Figma.InstanceNode.TransitionEasing",
+    "Figma.InstanceSwapPreferredValue.TypeValue",
+    "Figma.LayoutConstraint.Horizontal",
+    "Figma.LayoutConstraint.Vertical",
+    "Figma.LayoutGrid.Alignment",
+    "Figma.LayoutGrid.BoundVariables",
+    "Figma.LayoutGrid.Pattern",
+    "Figma.LineNode.BlendMode",
+    "Figma.LineNode.BoundVariables",
+    "Figma.LineNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.LineNode.BoundVariables.RectangleCornerRadii",
+    "Figma.LineNode.BoundVariables.Size",
+    "Figma.LineNode.GridChildHorizontalAlign",
+    "Figma.LineNode.GridChildVerticalAlign",
+    "Figma.LineNode.LayoutAlign",
+    "Figma.LineNode.LayoutPositioning",
+    "Figma.LineNode.LayoutSizingHorizontal",
+    "Figma.LineNode.LayoutSizingVertical",
+    "Figma.LineNode.MaskType",
+    "Figma.LineNode.ScrollBehavior",
+    "Figma.LineNode.StrokeAlign",
+    "Figma.LineNode.StrokeCap",
+    "Figma.LineNode.StrokeJoin",
+    "Figma.LineNode.TransitionEasing",
+    "Figma.LinkUnfurlNode.BoundVariables",
+    "Figma.LinkUnfurlNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.LinkUnfurlNode.BoundVariables.RectangleCornerRadii",
+    "Figma.LinkUnfurlNode.BoundVariables.Size",
+    "Figma.LinkUnfurlNode.ScrollBehavior",
+    "Figma.LocalVariable.ResolvedType",
+    "Figma.LocalVariable.Scopes",
+    "Figma.LocalVariable.ValuesByMode",
+    "Figma.LocalVariableCollection.Modes",
+    "Figma.Measurement.Offset",
+    "Figma.MeasurementOffsetInner.TypeValue",
+    "Figma.MeasurementOffsetOuter.TypeValue",
+    "Figma.MeasurementStartEnd.Side",
+    "Figma.MonotoneNoiseEffect.BlendMode",
+    "Figma.MonotoneNoiseEffect.NoiseType",
+    "Figma.MonotoneNoiseEffect.TypeValue",
+    "Figma.MultitoneNoiseEffect.BlendMode",
+    "Figma.MultitoneNoiseEffect.NoiseType",
+    "Figma.MultitoneNoiseEffect.TypeValue",
+    "Figma.NodeAction.Navigation",
+    "Figma.NodeAction.TypeValue",
+    "Figma.NormalBlurEffect.BoundVariables",
+    "Figma.NormalBlurEffect.TypeValue",
+    "Figma.OnKeyDownTrigger.Device",
+    "Figma.OnKeyDownTrigger.TypeValue",
+    "Figma.OnMediaHitTrigger.TypeValue",
+    "Figma.OpenURLAction.TypeValue",
+    "Figma.PathValue.WindingRule",
+    "Figma.PatternPaint.BlendMode",
+    "Figma.PatternPaint.HorizontalAlignment",
+    "Figma.PatternPaint.TileType",
+    "Figma.PatternPaint.TypeValue",
+    "Figma.PatternPaint.VerticalAlignment",
+    "Figma.PaymentInformation.ResourceType",
+    "Figma.PaymentStatus.TypeValue",
+    "Figma.ProgressiveBlurEffect.BlurType",
+    "Figma.ProgressiveBlurEffect.BoundVariables",
+    "Figma.ProgressiveBlurEffect.TypeValue",
+    "Figma.PrototypeDevice.Rotation",
+    "Figma.PrototypeDevice.TypeValue",
+    "Figma.PublishedStyle.StyleType",
+    "Figma.PublishedVariable.ResolvedDataType",
+    "Figma.RectangleNode.BlendMode",
+    "Figma.RectangleNode.BoundVariables",
+    "Figma.RectangleNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.RectangleNode.BoundVariables.RectangleCornerRadii",
+    "Figma.RectangleNode.BoundVariables.Size",
+    "Figma.RectangleNode.GridChildHorizontalAlign",
+    "Figma.RectangleNode.GridChildVerticalAlign",
+    "Figma.RectangleNode.LayoutAlign",
+    "Figma.RectangleNode.LayoutPositioning",
+    "Figma.RectangleNode.LayoutSizingHorizontal",
+    "Figma.RectangleNode.LayoutSizingVertical",
+    "Figma.RectangleNode.MaskType",
+    "Figma.RectangleNode.ScrollBehavior",
+    "Figma.RectangleNode.StrokeAlign",
+    "Figma.RectangleNode.StrokeCap",
+    "Figma.RectangleNode.StrokeJoin",
+    "Figma.RectangleNode.TransitionEasing",
+    "Figma.Region.CommentPinCorner",
+    "Figma.RegularPolygonNode.BlendMode",
+    "Figma.RegularPolygonNode.BoundVariables",
+    "Figma.RegularPolygonNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.RegularPolygonNode.BoundVariables.RectangleCornerRadii",
+    "Figma.RegularPolygonNode.BoundVariables.Size",
+    "Figma.RegularPolygonNode.GridChildHorizontalAlign",
+    "Figma.RegularPolygonNode.GridChildVerticalAlign",
+    "Figma.RegularPolygonNode.LayoutAlign",
+    "Figma.RegularPolygonNode.LayoutPositioning",
+    "Figma.RegularPolygonNode.LayoutSizingHorizontal",
+    "Figma.RegularPolygonNode.LayoutSizingVertical",
+    "Figma.RegularPolygonNode.MaskType",
+    "Figma.RegularPolygonNode.ScrollBehavior",
+    "Figma.RegularPolygonNode.StrokeAlign",
+    "Figma.RegularPolygonNode.StrokeCap",
+    "Figma.RegularPolygonNode.StrokeJoin",
+    "Figma.RegularPolygonNode.TransitionEasing",
+    "Figma.SectionNode.BoundVariables",
+    "Figma.SectionNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.SectionNode.BoundVariables.RectangleCornerRadii",
+    "Figma.SectionNode.BoundVariables.Size",
+    "Figma.SectionNode.DevStatus",
+    "Figma.SectionNode.DevStatus.TypeValue",
+    "Figma.SectionNode.GridChildHorizontalAlign",
+    "Figma.SectionNode.GridChildVerticalAlign",
+    "Figma.SectionNode.LayoutAlign",
+    "Figma.SectionNode.LayoutPositioning",
+    "Figma.SectionNode.LayoutSizingHorizontal",
+    "Figma.SectionNode.LayoutSizingVertical",
+    "Figma.SectionNode.ScrollBehavior",
+    "Figma.SectionNode.StrokeAlign",
+    "Figma.SectionNode.StrokeCap",
+    "Figma.SectionNode.StrokeJoin",
+    "Figma.SetVariableAction.TypeValue",
+    "Figma.SetVariableModeAction.TypeValue",
+    "Figma.ShapeWithTextNode.BlendMode",
+    "Figma.ShapeWithTextNode.BoundVariables",
+    "Figma.ShapeWithTextNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.ShapeWithTextNode.BoundVariables.RectangleCornerRadii",
+    "Figma.ShapeWithTextNode.BoundVariables.Size",
+    "Figma.ShapeWithTextNode.GridChildHorizontalAlign",
+    "Figma.ShapeWithTextNode.GridChildVerticalAlign",
+    "Figma.ShapeWithTextNode.LayoutAlign",
+    "Figma.ShapeWithTextNode.LayoutPositioning",
+    "Figma.ShapeWithTextNode.LayoutSizingHorizontal",
+    "Figma.ShapeWithTextNode.LayoutSizingVertical",
+    "Figma.ShapeWithTextNode.MaskType",
+    "Figma.ShapeWithTextNode.ScrollBehavior",
+    "Figma.ShapeWithTextNode.ShapeType",
+    "Figma.ShapeWithTextNode.StrokeAlign",
+    "Figma.ShapeWithTextNode.StrokeJoin",
+    "Figma.SimpleTransition.TypeValue",
+    "Figma.SliceNode.BoundVariables",
+    "Figma.SliceNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.SliceNode.BoundVariables.RectangleCornerRadii",
+    "Figma.SliceNode.BoundVariables.Size",
+    "Figma.SliceNode.ScrollBehavior",
+    "Figma.SlotContentId.Guid",
+    "Figma.SolidPaint.BlendMode",
+    "Figma.SolidPaint.BoundVariables",
+    "Figma.SolidPaint.TypeValue",
+    "Figma.StarNode.BlendMode",
+    "Figma.StarNode.BoundVariables",
+    "Figma.StarNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.StarNode.BoundVariables.RectangleCornerRadii",
+    "Figma.StarNode.BoundVariables.Size",
+    "Figma.StarNode.GridChildHorizontalAlign",
+    "Figma.StarNode.GridChildVerticalAlign",
+    "Figma.StarNode.LayoutAlign",
+    "Figma.StarNode.LayoutPositioning",
+    "Figma.StarNode.LayoutSizingHorizontal",
+    "Figma.StarNode.LayoutSizingVertical",
+    "Figma.StarNode.MaskType",
+    "Figma.StarNode.ScrollBehavior",
+    "Figma.StarNode.StrokeAlign",
+    "Figma.StarNode.StrokeCap",
+    "Figma.StarNode.StrokeJoin",
+    "Figma.StarNode.TransitionEasing",
+    "Figma.StickyNode.BlendMode",
+    "Figma.StickyNode.BoundVariables",
+    "Figma.StickyNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.StickyNode.BoundVariables.RectangleCornerRadii",
+    "Figma.StickyNode.BoundVariables.Size",
+    "Figma.StickyNode.GridChildHorizontalAlign",
+    "Figma.StickyNode.GridChildVerticalAlign",
+    "Figma.StickyNode.LayoutAlign",
+    "Figma.StickyNode.LayoutPositioning",
+    "Figma.StickyNode.LayoutSizingHorizontal",
+    "Figma.StickyNode.LayoutSizingVertical",
+    "Figma.StickyNode.MaskType",
+    "Figma.StickyNode.ScrollBehavior",
+    "Figma.Style.StyleType",
+    "Figma.TableCellNode.BoundVariables",
+    "Figma.TableCellNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.TableCellNode.BoundVariables.RectangleCornerRadii",
+    "Figma.TableCellNode.BoundVariables.Size",
+    "Figma.TableCellNode.GridChildHorizontalAlign",
+    "Figma.TableCellNode.GridChildVerticalAlign",
+    "Figma.TableCellNode.LayoutAlign",
+    "Figma.TableCellNode.LayoutPositioning",
+    "Figma.TableCellNode.LayoutSizingHorizontal",
+    "Figma.TableCellNode.LayoutSizingVertical",
+    "Figma.TableCellNode.ScrollBehavior",
+    "Figma.TableNode.BlendMode",
+    "Figma.TableNode.BoundVariables",
+    "Figma.TableNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.TableNode.BoundVariables.RectangleCornerRadii",
+    "Figma.TableNode.BoundVariables.Size",
+    "Figma.TableNode.GridChildHorizontalAlign",
+    "Figma.TableNode.GridChildVerticalAlign",
+    "Figma.TableNode.LayoutAlign",
+    "Figma.TableNode.LayoutPositioning",
+    "Figma.TableNode.LayoutSizingHorizontal",
+    "Figma.TableNode.LayoutSizingVertical",
+    "Figma.TableNode.ScrollBehavior",
+    "Figma.TableNode.StrokeAlign",
+    "Figma.TableNode.StrokeJoin",
+    "Figma.Team.OrgDiscoverability",
+    "Figma.Team.SharingAudienceControl",
+    "Figma.TextNode.BlendMode",
+    "Figma.TextNode.BoundVariables",
+    "Figma.TextNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.TextNode.BoundVariables.RectangleCornerRadii",
+    "Figma.TextNode.BoundVariables.Size",
+    "Figma.TextNode.GridChildHorizontalAlign",
+    "Figma.TextNode.GridChildVerticalAlign",
+    "Figma.TextNode.LayoutAlign",
+    "Figma.TextNode.LayoutPositioning",
+    "Figma.TextNode.LayoutSizingHorizontal",
+    "Figma.TextNode.LayoutSizingVertical",
+    "Figma.TextNode.LineTypes",
+    "Figma.TextNode.MaskType",
+    "Figma.TextNode.ScrollBehavior",
+    "Figma.TextNode.StrokeAlign",
+    "Figma.TextNode.StrokeCap",
+    "Figma.TextNode.StrokeJoin",
+    "Figma.TextNode.TransitionEasing",
+    "Figma.TextPathNode.BlendMode",
+    "Figma.TextPathNode.BoundVariables",
+    "Figma.TextPathNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.TextPathNode.BoundVariables.RectangleCornerRadii",
+    "Figma.TextPathNode.BoundVariables.Size",
+    "Figma.TextPathNode.GridChildHorizontalAlign",
+    "Figma.TextPathNode.GridChildVerticalAlign",
+    "Figma.TextPathNode.LayoutAlign",
+    "Figma.TextPathNode.LayoutPositioning",
+    "Figma.TextPathNode.LayoutSizingHorizontal",
+    "Figma.TextPathNode.LayoutSizingVertical",
+    "Figma.TextPathNode.MaskType",
+    "Figma.TextPathNode.ScrollBehavior",
+    "Figma.TextPathNode.StrokeAlign",
+    "Figma.TextPathNode.StrokeCap",
+    "Figma.TextPathNode.StrokeJoin",
+    "Figma.TextPathNode.TransitionEasing",
+    "Figma.TextPathTypeStyle.BoundVariables",
+    "Figma.TextPathTypeStyle.SemanticItalic",
+    "Figma.TextPathTypeStyle.SemanticWeight",
+    "Figma.TextPathTypeStyle.TextAlignHorizontal",
+    "Figma.TextPathTypeStyle.TextAlignVertical",
+    "Figma.TextPathTypeStyle.TextCase",
+    "Figma.TextureEffect.TypeValue",
+    "Figma.TransformGroupNode.BlendMode",
+    "Figma.TransformGroupNode.BoundVariables",
+    "Figma.TransformGroupNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.TransformGroupNode.BoundVariables.RectangleCornerRadii",
+    "Figma.TransformGroupNode.BoundVariables.Size",
+    "Figma.TransformGroupNode.CounterAxisAlignContent",
+    "Figma.TransformGroupNode.CounterAxisAlignItems",
+    "Figma.TransformGroupNode.CounterAxisSizingMode",
+    "Figma.TransformGroupNode.DevStatus",
+    "Figma.TransformGroupNode.DevStatus.TypeValue",
+    "Figma.TransformGroupNode.GridChildHorizontalAlign",
+    "Figma.TransformGroupNode.GridChildVerticalAlign",
+    "Figma.TransformGroupNode.LayoutAlign",
+    "Figma.TransformGroupNode.LayoutMode",
+    "Figma.TransformGroupNode.LayoutPositioning",
+    "Figma.TransformGroupNode.LayoutSizingHorizontal",
+    "Figma.TransformGroupNode.LayoutSizingVertical",
+    "Figma.TransformGroupNode.LayoutWrap",
+    "Figma.TransformGroupNode.MaskType",
+    "Figma.TransformGroupNode.OverflowDirection",
+    "Figma.TransformGroupNode.PrimaryAxisAlignItems",
+    "Figma.TransformGroupNode.PrimaryAxisSizingMode",
+    "Figma.TransformGroupNode.ScrollBehavior",
+    "Figma.TransformGroupNode.StrokeAlign",
+    "Figma.TransformGroupNode.StrokeCap",
+    "Figma.TransformGroupNode.StrokeJoin",
+    "Figma.TransformGroupNode.TransitionEasing",
+    "Figma.Trigger.Delay",
+    "Figma.Trigger.Delay.TypeValue",
+    "Figma.Trigger.Object",
+    "Figma.Trigger.Object.TypeValue",
+    "Figma.Trigger.OnMediaEnd",
+    "Figma.Trigger.OnMediaEnd.TypeValue",
+    "Figma.TypeStyle.BoundVariables",
+    "Figma.TypeStyle.FontVariantPosition",
+    "Figma.TypeStyle.LineHeightUnit",
+    "Figma.TypeStyle.SemanticItalic",
+    "Figma.TypeStyle.SemanticWeight",
+    "Figma.TypeStyle.TextAlignHorizontal",
+    "Figma.TypeStyle.TextAlignVertical",
+    "Figma.TypeStyle.TextAutoResize",
+    "Figma.TypeStyle.TextCase",
+    "Figma.TypeStyle.TextDecoration",
+    "Figma.TypeStyle.TextTruncation",
+    "Figma.UpdateMediaRuntimeAction.AmountToSkip",
+    "Figma.UpdateMediaRuntimeAction.AmountToSkip.MediaAction",
+    "Figma.UpdateMediaRuntimeAction.AmountToSkip.TypeValue",
+    "Figma.UpdateMediaRuntimeAction.NewTimestamp",
+    "Figma.UpdateMediaRuntimeAction.NewTimestamp.MediaAction",
+    "Figma.UpdateMediaRuntimeAction.NewTimestamp.TypeValue",
+    "Figma.UpdateMediaRuntimeAction.UpdateMediaRuntime",
+    "Figma.UpdateMediaRuntimeAction.UpdateMediaRuntime.MediaAction",
+    "Figma.UpdateMediaRuntimeAction.UpdateMediaRuntime.TypeValue",
+    "Figma.VariableAlias.TypeValue",
+    "Figma.VariableCollectionCreate.Action",
+    "Figma.VariableCollectionDelete.Action",
+    "Figma.VariableCollectionUpdate.Action",
+    "Figma.VariableComposedColor.Object",
+    "Figma.VariableComposedColor.Object.Color",
+    "Figma.VariableComposedColor.Object2",
+    "Figma.VariableComposedColor.Object2.Opacity",
+    "Figma.VariableCreate.Action",
+    "Figma.VariableCreate.ResolvedType",
+    "Figma.VariableCreate.Scopes",
+    "Figma.VariableData.ResolvedType",
+    "Figma.VariableData.TypeValue",
+    "Figma.VariableData.Value",
+    "Figma.VariableDelete.Action",
+    "Figma.VariableModeCreate.Action",
+    "Figma.VariableModeDelete.Action",
+    "Figma.VariableModeUpdate.Action",
+    "Figma.VariableUpdate.Action",
+    "Figma.VariableUpdate.Scopes",
+    "Figma.VectorNode.BlendMode",
+    "Figma.VectorNode.BoundVariables",
+    "Figma.VectorNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.VectorNode.BoundVariables.RectangleCornerRadii",
+    "Figma.VectorNode.BoundVariables.Size",
+    "Figma.VectorNode.GridChildHorizontalAlign",
+    "Figma.VectorNode.GridChildVerticalAlign",
+    "Figma.VectorNode.LayoutAlign",
+    "Figma.VectorNode.LayoutPositioning",
+    "Figma.VectorNode.LayoutSizingHorizontal",
+    "Figma.VectorNode.LayoutSizingVertical",
+    "Figma.VectorNode.MaskType",
+    "Figma.VectorNode.ScrollBehavior",
+    "Figma.VectorNode.StrokeAlign",
+    "Figma.VectorNode.StrokeCap",
+    "Figma.VectorNode.StrokeJoin",
+    "Figma.VectorNode.TransitionEasing",
+    "Figma.WashiTapeNode.BlendMode",
+    "Figma.WashiTapeNode.BoundVariables",
+    "Figma.WashiTapeNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.WashiTapeNode.BoundVariables.RectangleCornerRadii",
+    "Figma.WashiTapeNode.BoundVariables.Size",
+    "Figma.WashiTapeNode.GridChildHorizontalAlign",
+    "Figma.WashiTapeNode.GridChildVerticalAlign",
+    "Figma.WashiTapeNode.LayoutAlign",
+    "Figma.WashiTapeNode.LayoutPositioning",
+    "Figma.WashiTapeNode.LayoutSizingHorizontal",
+    "Figma.WashiTapeNode.LayoutSizingVertical",
+    "Figma.WashiTapeNode.MaskType",
+    "Figma.WashiTapeNode.ScrollBehavior",
+    "Figma.WashiTapeNode.StrokeAlign",
+    "Figma.WashiTapeNode.StrokeCap",
+    "Figma.WashiTapeNode.StrokeJoin",
+    "Figma.WashiTapeNode.TransitionEasing",
+    "Figma.Webhook.EventType",
+    "Figma.Webhook.Status",
+    "Figma.WidgetNode.BoundVariables",
+    "Figma.WidgetNode.BoundVariables.IndividualStrokeWeights",
+    "Figma.WidgetNode.BoundVariables.RectangleCornerRadii",
+    "Figma.WidgetNode.BoundVariables.Size",
+    "Figma.WidgetNode.ScrollBehavior"
+  ],
+  "operations": {
+    "DELETE /v1/files/{file_key}/comments/{comment_id}": "v1.files.comments.delete(fileKey:commentId:)",
+    "DELETE /v1/files/{file_key}/comments/{comment_id}/reactions": "v1.files.comments.reactions.delete(fileKey:commentId:_:)",
+    "DELETE /v1/files/{file_key}/dev_resources/{dev_resource_id}": "v1.files.devResources.delete(fileKey:devResourceId:)",
+    "DELETE /v2/webhooks/{webhook_id}": "v2.webhooks.delete(webhookId:)",
+    "GET /v1/activity_logs": "v1.activityLogs.list(_:)",
+    "GET /v1/ai_usage/daily": "v1.aiUsage.daily.list(_:)",
+    "GET /v1/analytics/libraries/{file_key}/component/actions": "v1.analytics.libraries.component.actions.list(fileKey:_:)",
+    "GET /v1/analytics/libraries/{file_key}/component/usages": "v1.analytics.libraries.component.usages.list(fileKey:_:)",
+    "GET /v1/analytics/libraries/{file_key}/style/actions": "v1.analytics.libraries.style.actions.list(fileKey:_:)",
+    "GET /v1/analytics/libraries/{file_key}/style/usages": "v1.analytics.libraries.style.usages.list(fileKey:_:)",
+    "GET /v1/analytics/libraries/{file_key}/variable/actions": "v1.analytics.libraries.variable.actions.list(fileKey:_:)",
+    "GET /v1/analytics/libraries/{file_key}/variable/usages": "v1.analytics.libraries.variable.usages.list(fileKey:_:)",
+    "GET /v1/component_sets/{key}": "v1.componentSets.get(key:)",
+    "GET /v1/components/{key}": "v1.components.get(key:)",
+    "GET /v1/files/{file_key}": "v1.files.get(fileKey:_:)",
+    "GET /v1/files/{file_key}/comments": "v1.files.comments.list(fileKey:_:)",
+    "GET /v1/files/{file_key}/comments/{comment_id}/reactions": "v1.files.comments.reactions.list(fileKey:commentId:_:)",
+    "GET /v1/files/{file_key}/component_sets": "v1.files.componentSets.list(fileKey:)",
+    "GET /v1/files/{file_key}/components": "v1.files.components.list(fileKey:)",
+    "GET /v1/files/{file_key}/dev_resources": "v1.files.devResources.list(fileKey:_:)",
+    "GET /v1/files/{file_key}/images": "v1.files.images.get(fileKey:)",
+    "GET /v1/files/{file_key}/meta": "v1.files.meta.get(fileKey:)",
+    "GET /v1/files/{file_key}/nodes": "v1.files.nodes.get(fileKey:_:)",
+    "GET /v1/files/{file_key}/styles": "v1.files.styles.list(fileKey:)",
+    "GET /v1/files/{file_key}/variables/local": "v1.files.variables.local.get(fileKey:)",
+    "GET /v1/files/{file_key}/variables/published": "v1.files.variables.published.get(fileKey:)",
+    "GET /v1/files/{file_key}/versions": "v1.files.versions.list(fileKey:_:)",
+    "GET /v1/images/{file_key}": "v1.images.get(fileKey:_:)",
+    "GET /v1/me": "v1.me.get()",
+    "GET /v1/oembed": "v1.oembed.get(_:)",
+    "GET /v1/payments": "v1.payments.get(_:)",
+    "GET /v1/projects/{project_id}/files": "v1.projects.files.list(projectId:_:)",
+    "GET /v1/projects/{project_id}/meta": "v1.projects.meta.get(projectId:)",
+    "GET /v1/styles/{key}": "v1.styles.get(key:)",
+    "GET /v1/teams/{team_id}": "v1.teams.get(teamId:)",
+    "GET /v1/teams/{team_id}/component_sets": "v1.teams.componentSets.list(teamId:_:)",
+    "GET /v1/teams/{team_id}/components": "v1.teams.components.list(teamId:_:)",
+    "GET /v1/teams/{team_id}/projects": "v1.teams.projects.list(teamId:)",
+    "GET /v1/teams/{team_id}/styles": "v1.teams.styles.list(teamId:_:)",
+    "GET /v2/folders/{folder_id}/files": "v2.folders.files.list(folderId:_:)",
+    "GET /v2/folders/{folder_id}/folders": "v2.folders.folders.list(folderId:)",
+    "GET /v2/folders/{folder_id}/meta": "v2.folders.meta.get(folderId:)",
+    "GET /v2/teams/{team_id}/folders": "v2.teams.folders.list(teamId:)",
+    "GET /v2/teams/{team_id}/webhooks": "v2.teams.webhooks.list(teamId:)",
+    "GET /v2/webhooks": "v2.webhooks.list(_:)",
+    "GET /v2/webhooks/{webhook_id}": "v2.webhooks.get(webhookId:)",
+    "GET /v2/webhooks/{webhook_id}/requests": "v2.webhooks.requests.list(webhookId:)",
+    "POST /v1/dev_resources": "v1.devResources.create(_:)",
+    "POST /v1/developer_logs": "v1.developerLogs.create(_:)",
+    "POST /v1/files/{file_key}/comments": "v1.files.comments.create(fileKey:_:)",
+    "POST /v1/files/{file_key}/comments/{comment_id}/reactions": "v1.files.comments.reactions.create(fileKey:commentId:_:)",
+    "POST /v1/files/{file_key}/duplicate": "v1.files.duplicate(fileKey:_:)",
+    "POST /v1/files/{file_key}/variables": "v1.files.variables.update(fileKey:_:)",
+    "POST /v1/teams": "v1.teams.create(_:)",
+    "POST /v1/teams/{team_id}/folders": "v1.teams.createFolder(teamId:_:)",
+    "POST /v1/teams/{team_id}/invites": "v1.teams.invite(teamId:_:)",
+    "POST /v2/webhooks": "v2.webhooks.create(_:)",
+    "PUT /v1/dev_resources": "v1.devResources.update(_:)",
+    "PUT /v2/webhooks/{webhook_id}": "v2.webhooks.update(webhookId:_:)"
+  },
+  "types": {
+    "Action": "Action",
+    "ActivityLog": "ActivityLog",
+    "ActivityLogFileEntity": "ActivityLogFileEntity",
+    "ActivityLogFileRepoEntity": "ActivityLogFileRepoEntity",
+    "ActivityLogOrgEntity": "ActivityLogOrgEntity",
+    "ActivityLogPluginEntity": "ActivityLogPluginEntity",
+    "ActivityLogProjectEntity": "ActivityLogProjectEntity",
+    "ActivityLogTeamEntity": "ActivityLogTeamEntity",
+    "ActivityLogUserEntity": "ActivityLogUserEntity",
+    "ActivityLogWidgetEntity": "ActivityLogWidgetEntity",
+    "ActivityLogWorkspaceEntity": "ActivityLogWorkspaceEntity",
+    "AfterTimeoutTrigger": "AfterTimeoutTrigger",
+    "AiUsageDailyRow": "AiUsageDailyRow",
+    "ArcData": "ArcData",
+    "BlurEffect": "BlurEffect",
+    "BooleanOperationNode": "BooleanOperationNode",
+    "CanvasNode": "CanvasNode",
+    "ColorStop": "ColorStop",
+    "Comment": "Comment",
+    "Component": "Component",
+    "ComponentNode": "ComponentNode",
+    "ComponentProperty": "ComponentProperty",
+    "ComponentPropertyDefinition": "ComponentPropertyDefinition",
+    "ComponentSet": "ComponentSet",
+    "ComponentSetNode": "ComponentSetNode",
+    "ConditionalAction": "ConditionalAction",
+    "ConditionalBlock": "ConditionalBlock",
+    "ConnectorEndpoint": "ConnectorEndpoint",
+    "ConnectorNode": "ConnectorNode",
+    "ConnectorTextBackground": "ConnectorTextBackground",
+    "Constraint": "Constraint",
+    "DevResource": "DevResource",
+    "DeveloperLog": "DeveloperLog",
+    "DeveloperLogAction": "DeveloperLogAction",
+    "DeveloperLogActor": "DeveloperLogActor",
+    "DeveloperLogContext": "DeveloperLogContext",
+    "DeveloperLogResource": "DeveloperLogResource",
+    "DirectionalTransition": "DirectionalTransition",
+    "DocumentNode": "DocumentNode",
+    "DocumentationLink": "DocumentationLink",
+    "DropShadowEffect": "DropShadowEffect",
+    "DuotoneNoiseEffect": "DuotoneNoiseEffect",
+    "Easing": "Easing",
+    "Effect": "Effect",
+    "EllipseNode": "EllipseNode",
+    "EmbedNode": "EmbedNode",
+    "ExportSetting": "ExportSetting",
+    "Expression": "Expression",
+    "FlowStartingPoint": "FlowStartingPoint",
+    "Folder": "Folder",
+    "FrameInfo": "FrameInfo",
+    "FrameNode": "FrameNode",
+    "FrameOffset": "FrameOffset",
+    "FrameOffsetRegion": "FrameOffsetRegion",
+    "GradientPaint": "GradientPaint",
+    "GroupNode": "GroupNode",
+    "Hyperlink": "Hyperlink",
+    "ImageFilters": "ImageFilters",
+    "ImagePaint": "ImagePaint",
+    "InnerShadowEffect": "InnerShadowEffect",
+    "InstanceNode": "InstanceNode",
+    "InstanceSwapPreferredValue": "InstanceSwapPreferredValue",
+    "Interaction": "Interaction",
+    "LayoutConstraint": "LayoutConstraint",
+    "LayoutGrid": "LayoutGrid",
+    "LibraryAnalyticsComponentActionsByAsset": "LibraryAnalyticsComponentActionsByAsset",
+    "LibraryAnalyticsComponentActionsByTeam": "LibraryAnalyticsComponentActionsByTeam",
+    "LibraryAnalyticsComponentUsagesByAsset": "LibraryAnalyticsComponentUsagesByAsset",
+    "LibraryAnalyticsComponentUsagesByFile": "LibraryAnalyticsComponentUsagesByFile",
+    "LibraryAnalyticsStyleActionsByAsset": "LibraryAnalyticsStyleActionsByAsset",
+    "LibraryAnalyticsStyleActionsByTeam": "LibraryAnalyticsStyleActionsByTeam",
+    "LibraryAnalyticsStyleUsagesByAsset": "LibraryAnalyticsStyleUsagesByAsset",
+    "LibraryAnalyticsStyleUsagesByFile": "LibraryAnalyticsStyleUsagesByFile",
+    "LibraryAnalyticsVariableActionsByAsset": "LibraryAnalyticsVariableActionsByAsset",
+    "LibraryAnalyticsVariableActionsByTeam": "LibraryAnalyticsVariableActionsByTeam",
+    "LibraryAnalyticsVariableUsagesByAsset": "LibraryAnalyticsVariableUsagesByAsset",
+    "LibraryAnalyticsVariableUsagesByFile": "LibraryAnalyticsVariableUsagesByFile",
+    "LineNode": "LineNode",
+    "LinkUnfurlNode": "LinkUnfurlNode",
+    "LocalVariable": "LocalVariable",
+    "LocalVariableCollection": "LocalVariableCollection",
+    "Measurement": "Measurement",
+    "MeasurementOffsetInner": "MeasurementOffsetInner",
+    "MeasurementOffsetOuter": "MeasurementOffsetOuter",
+    "MeasurementStartEnd": "MeasurementStartEnd",
+    "MonotoneNoiseEffect": "MonotoneNoiseEffect",
+    "MultitoneNoiseEffect": "MultitoneNoiseEffect",
+    "Node": "Node",
+    "NodeAction": "NodeAction",
+    "NoiseEffect": "NoiseEffect",
+    "NormalBlurEffect": "NormalBlurEffect",
+    "OnKeyDownTrigger": "OnKeyDownTrigger",
+    "OnMediaHitTrigger": "OnMediaHitTrigger",
+    "OpenURLAction": "OpenURLAction",
+    "Overrides": "Overrides",
+    "Paint": "Paint",
+    "PaintOverride": "PaintOverride",
+    "Path": "PathValue",
+    "PatternPaint": "PatternPaint",
+    "PaymentInformation": "PaymentInformation",
+    "PaymentStatus": "PaymentStatus",
+    "ProgressiveBlurEffect": "ProgressiveBlurEffect",
+    "Project": "Project",
+    "PrototypeDevice": "PrototypeDevice",
+    "PublishedComponent": "PublishedComponent",
+    "PublishedComponentSet": "PublishedComponentSet",
+    "PublishedStyle": "PublishedStyle",
+    "PublishedVariable": "PublishedVariable",
+    "PublishedVariableCollection": "PublishedVariableCollection",
+    "RGB": "RGB",
+    "RGBA": "RGBA",
+    "Reaction": "Reaction",
+    "Rectangle": "Rectangle",
+    "RectangleNode": "RectangleNode",
+    "Region": "Region",
+    "RegularPolygonNode": "RegularPolygonNode",
+    "ResponseCursor": "ResponseCursor",
+    "ResponsePagination": "ResponsePagination",
+    "SectionNode": "SectionNode",
+    "SetVariableAction": "SetVariableAction",
+    "SetVariableModeAction": "SetVariableModeAction",
+    "ShapeWithTextNode": "ShapeWithTextNode",
+    "SimpleTransition": "SimpleTransition",
+    "Size": "Size",
+    "SliceNode": "SliceNode",
+    "SlotContentId": "SlotContentId",
+    "SlotSettings": "SlotSettings",
+    "SolidPaint": "SolidPaint",
+    "StarNode": "StarNode",
+    "StickyNode": "StickyNode",
+    "StrokeWeights": "StrokeWeights",
+    "Style": "Style",
+    "SubcanvasNode": "SubcanvasNode",
+    "TableCellNode": "TableCellNode",
+    "TableNode": "TableNode",
+    "Team": "Team",
+    "TextNode": "TextNode",
+    "TextPathNode": "TextPathNode",
+    "TextPathTypeStyle": "TextPathTypeStyle",
+    "TextureEffect": "TextureEffect",
+    "TransformGroupNode": "TransformGroupNode",
+    "Transition": "Transition",
+    "Trigger": "Trigger",
+    "TypeStyle": "TypeStyle",
+    "UpdateMediaRuntimeAction": "UpdateMediaRuntimeAction",
+    "User": "User",
+    "VariableAlias": "VariableAlias",
+    "VariableChange": "VariableChange",
+    "VariableCodeSyntax": "VariableCodeSyntax",
+    "VariableCollectionChange": "VariableCollectionChange",
+    "VariableCollectionCreate": "VariableCollectionCreate",
+    "VariableCollectionDelete": "VariableCollectionDelete",
+    "VariableCollectionUpdate": "VariableCollectionUpdate",
+    "VariableComposedColor": "VariableComposedColor",
+    "VariableCreate": "VariableCreate",
+    "VariableData": "VariableData",
+    "VariableDelete": "VariableDelete",
+    "VariableModeChange": "VariableModeChange",
+    "VariableModeCreate": "VariableModeCreate",
+    "VariableModeDelete": "VariableModeDelete",
+    "VariableModeUpdate": "VariableModeUpdate",
+    "VariableModeValue": "VariableModeValue",
+    "VariableUpdate": "VariableUpdate",
+    "VariableValue": "VariableValue",
+    "Vector": "Vector",
+    "VectorNode": "VectorNode",
+    "Version": "Version",
+    "WashiTapeNode": "WashiTapeNode",
+    "WebhookV2": "Webhook",
+    "WebhookV2Request": "WebhookRequest",
+    "WebhookV2RequestInfo": "WebhookRequestInfo",
+    "WebhookV2ResponseInfo": "WebhookResponseInfo",
+    "WidgetNode": "WidgetNode"
+  }
+}

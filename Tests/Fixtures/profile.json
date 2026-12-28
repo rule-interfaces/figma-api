@@ -1,0 +1,158 @@
+{
+  "namespace": "Figma",
+  "operations": {
+    "PUT /v2/webhooks/{webhook_id}": "update",
+    "PUT /v1/dev_resources": "update",
+    "POST /v1/teams/{team_id}/folders": "createFolder",
+    "POST /v1/teams/{team_id}/invites": "invite",
+    "POST /v1/files/{file_key}/variables": "update"
+  },
+  "steps": {
+    "/v1/files/{file_key}": "file",
+    "/v1/components/{key}": "component",
+    "/v1/component_sets/{key}": "componentSet",
+    "/v1/styles/{key}": "style",
+    "/v1/analytics/libraries/{file_key}": "library",
+    "/v1/images/{file_key}": "images"
+  },
+  "types": {
+    "WebhookV2": "Webhook",
+    "WebhookV2Request": "WebhookRequest",
+    "WebhookV2RequestInfo": "WebhookRequestInfo",
+    "WebhookV2ResponseInfo": "WebhookResponseInfo"
+  },
+  "corrections": {
+    "paths": {
+      "/v1/files/{file_key}/versions": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/files/{file_key}/comments": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/files/{file_key}/comments/{comment_id}/reactions": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/files/{file_key}/components": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/files/{file_key}/component_sets": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/files/{file_key}/styles": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/files/{file_key}/dev_resources": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/teams/{team_id}/components": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/teams/{team_id}/component_sets": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/teams/{team_id}/styles": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/teams/{team_id}/projects": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/projects/{project_id}/files": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2/teams/{team_id}/folders": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2/folders/{folder_id}/folders": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2/folders/{folder_id}/files": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2/webhooks": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2/teams/{team_id}/webhooks": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2/webhooks/{webhook_id}/requests": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/ai_usage/daily": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/activity_logs": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/analytics/libraries/{file_key}/component/actions": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/analytics/libraries/{file_key}/component/usages": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/analytics/libraries/{file_key}/style/actions": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/analytics/libraries/{file_key}/style/usages": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/analytics/libraries/{file_key}/variable/actions": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v1/analytics/libraries/{file_key}/variable/usages": {
+        "get": {
+          "x-lists": true
+        }
+      }
+    }
+  }
+}
