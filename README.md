@@ -1517,6 +1517,6 @@ Module `Tagged` here has the same name as the one of pointfreeco/swift-tagged; t
 
 ## Notice
 
-`Tests/Fixtures/openapi.yaml` is Figma's own description, 59 operations, copied unchanged from [figma/rest-api-spec](https://github.com/figma/rest-api-spec/blob/af027cd20aca8326a41115e4d15bbdf875158e81/openapi/openapi.yaml). It keeps its own licence, the MIT License in `Tests/Fixtures/LICENSE`; the licences of this package cover only what we add. This package is independent of Figma, which neither makes nor endorses it.
+`Tests/Fixtures/openapi.yaml` is Figma's own description, copied unchanged from [figma/rest-api-spec](https://github.com/figma/rest-api-spec/blob/main/openapi/openapi.yaml). It keeps its own licence, the MIT License in `Tests/Fixtures/LICENSE`; the licences of this package cover only what we add. This package is independent of Figma, which neither makes nor endorses it.
 
 `swift run --traits Generator "Figma Generator" generate --description Tests/Fixtures/openapi.yaml` writes the code again, and `coverage` in the place of `generate` lists what is missing.
