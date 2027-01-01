@@ -40,13 +40,13 @@ extension Figma.Failure.Refusal: Coding {
             buffer.content = nil
             return
         }
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try Figma.Failure.Explanation.coder.serialize(Figma.Failure.Explanation(message: reason), into: &text)
+            text = try Figma.Failure.Explanation.coder.serialize(Figma.Failure.Explanation(message: reason))
         } catch {
             throw .unprintable
         }
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
     }
 }
 
