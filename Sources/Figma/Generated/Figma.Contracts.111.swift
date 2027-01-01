@@ -12,6 +12,7 @@ extension Figma.Path.V1.Project {
 }
 
 extension Figma.Path.V1.Project.Files {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func list(branchData: Bool? = nil) async throws(Figma.Failure) -> FigmaContracts.API.V1.Projects.Files.Reply.List {
         try await self.contract.v1.projects.files.list(projectId: self.projectId, FigmaContracts.API.V1.Projects.Files.Request.ListQuery(branchData: branchData))
     }

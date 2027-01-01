@@ -12,5 +12,6 @@ extension Figma.Path.V2.Team {
 }
 
 extension Figma.Path.V2.Team.Webhooks {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func list() async throws(Figma.Failure) -> FigmaContracts.API.V2.Teams.Webhooks.Reply.List { try await self.contract.v2.teams.webhooks.list(teamId: self.teamId) }
 }

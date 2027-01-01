@@ -3,7 +3,7 @@ public import JSON
 public import JSON_Macros
 
 extension Figma {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct VariableModeValue: Hashable, Sendable, JSON.Coded {
         @Named("variableId")
         public var variableId: String

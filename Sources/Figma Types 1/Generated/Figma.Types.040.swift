@@ -2,7 +2,7 @@ public import JSON
 public import JSON_Macros
 
 extension Figma {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Webhook: Hashable, Sendable, JSON.Coded {
         public var id: String
         public var eventType: Figma.Webhook.EventType

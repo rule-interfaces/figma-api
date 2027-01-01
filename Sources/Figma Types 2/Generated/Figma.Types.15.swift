@@ -94,7 +94,7 @@ extension Figma {
         @Named("strokeDashes")
         public var strokeDashes: [Double]?
         @Named("fillOverrideTable")
-        public var fillOverrideTable: [String: Figma.PaintOverride]?
+        public var fillOverrideTable: [String: Figma.PaintOverride?]?
         @Named("fillGeometry")
         public var fillGeometry: [Figma.PathValue]?
         @Named("strokeGeometry")
@@ -171,7 +171,7 @@ extension Figma {
             strokeAlign: Figma.WashiTapeNode.StrokeAlign? = nil,
             strokeJoin: Figma.WashiTapeNode.StrokeJoin? = nil,
             strokeDashes: [Double]? = nil,
-            fillOverrideTable: [String: Figma.PaintOverride]? = nil,
+            fillOverrideTable: [String: Figma.PaintOverride?]? = nil,
             fillGeometry: [Figma.PathValue]? = nil,
             strokeGeometry: [Figma.PathValue]? = nil,
             strokeCap: Figma.WashiTapeNode.StrokeCap? = nil,

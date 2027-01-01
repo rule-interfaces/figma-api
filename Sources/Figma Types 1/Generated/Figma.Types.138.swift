@@ -149,7 +149,7 @@ extension Figma.UpdateMediaRuntimeAction {
 }
 
 extension Figma.UpdateMediaRuntimeAction {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct UpdateMediaRuntime: Hashable, Sendable, JSON.Coded {
         public let type: Figma.UpdateMediaRuntimeAction.UpdateMediaRuntime.TypeValue
         @Named("mediaAction")

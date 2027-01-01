@@ -85,6 +85,8 @@ let package = Package(
             name: "Figma",
             dependencies: [
                 .target(name: "Figma Types"),
+                .target(name: "Figma Types 1"),
+                .target(name: "Figma Types 2"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "Email", package: "email"),

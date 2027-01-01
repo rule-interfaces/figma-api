@@ -87,9 +87,9 @@ extension FigmaContracts.API.V1.Images.Reply {
     @Coded(keys: .snake, nulls: .omitted)
     public struct Get: Hashable, Sendable, JSON.Coded {
         public var err: JSON
-        public var images: [String: Coder::Coder.Text<IETF.RFC.`3986`.URI>]
+        public var images: [String: Coder::Coder.Text<IETF.RFC.`3986`.URI>?]
 
-        public init(err: JSON, images: [String: Coder::Coder.Text<IETF.RFC.`3986`.URI>]) {
+        public init(err: JSON, images: [String: Coder::Coder.Text<IETF.RFC.`3986`.URI>?]) {
             self.err = err
             self.images = images
         }

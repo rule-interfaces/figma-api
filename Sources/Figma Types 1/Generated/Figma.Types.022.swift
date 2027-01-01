@@ -5,7 +5,7 @@ import JSON_IETF_RFC_3339
 public import JSON_Macros
 
 extension Figma {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Team: Hashable, Sendable, JSON.Coded {
         public var id: String
         public var name: String

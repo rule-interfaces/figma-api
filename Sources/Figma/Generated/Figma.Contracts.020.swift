@@ -144,7 +144,7 @@ extension FigmaContracts.API.V1.Teams.Reply {
 }
 
 extension FigmaContracts.API.V1.Teams.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct CreateFolder: Hashable, Sendable, JSON.Coded {
         public var id: String
         public var name: String

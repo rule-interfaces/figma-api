@@ -2,7 +2,7 @@ public import JSON
 public import JSON_Macros
 
 extension Figma {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct ActivityLog: Hashable, Sendable, JSON.Coded {
         public var id: String
         public var timestamp: Double
@@ -73,7 +73,7 @@ extension Figma.ActivityLog {
 }
 
 extension Figma.ActivityLog {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Action: Hashable, Sendable, JSON.Coded {
         public var type: String
         public var details: JSON?
@@ -101,7 +101,7 @@ extension Figma.ActivityLog {
 }
 
 extension Figma.ActivityLog {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Context: Hashable, Sendable, JSON.Coded {
         public var ipAddress: String
         public var isFigmaSupportTeamAction: Bool

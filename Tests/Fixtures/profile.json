@@ -1,5 +1,6 @@
 {
   "namespace": "Figma",
+  "description": "Tests/Fixtures/openapi.yaml",
   "operations": {
     "PUT /v2/webhooks/{webhook_id}": "update",
     "PUT /v1/dev_resources": "update",

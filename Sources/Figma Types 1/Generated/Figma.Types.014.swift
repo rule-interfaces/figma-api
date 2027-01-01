@@ -23,7 +23,7 @@ extension Figma {
         @Named("rootVariableCollectionId")
         public var rootVariableCollectionId: String?
         @Named("variableOverrides")
-        public var variableOverrides: [String: [String: Figma.VariableValue]]?
+        public var variableOverrides: [String: [String: Figma.VariableValue?]]?
 
         public init(
             id: String,
@@ -37,7 +37,7 @@ extension Figma {
             isExtension: Bool? = nil,
             parentVariableCollectionId: String? = nil,
             rootVariableCollectionId: String? = nil,
-            variableOverrides: [String: [String: Figma.VariableValue]]? = nil
+            variableOverrides: [String: [String: Figma.VariableValue?]]? = nil
         ) {
             self.id = id
             self.name = name

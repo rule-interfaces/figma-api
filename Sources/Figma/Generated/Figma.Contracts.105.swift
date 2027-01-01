@@ -12,5 +12,6 @@ extension Figma.Path.V1.Team {
 }
 
 extension Figma.Path.V1.Team.Projects {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func list() async throws(Figma.Failure) -> FigmaContracts.API.V1.Teams.Projects.Reply.List { try await self.contract.v1.teams.projects.list(teamId: self.teamId) }
 }
